@@ -1,0 +1,936 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+
+<title>JBL Christmas & New Year Giveaway</title>
+
+<meta name="description" content="Enter the Christmas and New Year JBL portable speaker giveaway. South African competition. See eligibility and terms.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --orange: #ff6500;
+    --black: #101010;
+    --dark: #181818;
+    --white: #ffffff;
+    --muted: #a4a4a4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+/* ANNOUNCEMENT */
+
+.announcement {
+    background: var(--orange);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #101010;
+    border-bottom: 1px solid #292929;
+}
+
+nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-size: 13px;
+    color: #ddd;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+.nav-button {
+    background: var(--orange);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: 800;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+    radial-gradient(ellipse at 75% 45%, rgba(255,101,0,.19), transparent 42%),
+    linear-gradient(110deg, #101010 30%, #1b1714 100%);
+    padding: 85px 0 90px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 900;
+    line-height: 1.04;
+    letter-spacing: -3px;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    color: #c4c4c4;
+    font-size: 16px;
+    max-width: 490px;
+    margin-bottom: 28px;
+}
+
+.limited {
+    display: inline-block;
+    padding: 9px 14px;
+    border: 1px solid rgba(255,101,0,.6);
+    border-radius: 4px;
+    color: #ff9a5c;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    padding: 17px 28px;
+    border-radius: 5px;
+    font-weight: 900;
+    font-size: 14px;
+    transition: .2s;
+    border: none;
+    cursor: pointer;
+}
+
+.primary-button:hover {
+    background: #e95800;
+    transform: translateY(-2px);
+}
+
+.hero-note {
+    color: #999;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 570px;
+    display: block;
+    margin: auto;
+    filter: drop-shadow(0 20px 45px rgba(255,101,0,.15));
+}
+
+/* BENEFITS */
+
+.benefits {
+    background: #171717;
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+    padding: 24px 0;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.benefit strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.benefit span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* SECTIONS */
+
+section.content-section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* PRIZE */
+
+.prize-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.prize-image {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.prize-info h2 {
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.prize-info p {
+    color: #aaa;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.prize-list {
+    list-style: none;
+}
+
+.prize-list li {
+    margin: 13px 0;
+    font-size: 14px;
+}
+
+.prize-list li::before {
+    content: "✓";
+    color: var(--orange);
+    font-weight: 900;
+    margin-right: 12px;
+}
+
+/* HOW IT WORKS */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.step {
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 9px;
+    padding: 28px;
+}
+
+.step-number {
+    font-size: 34px;
+    color: var(--orange);
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+.step h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.step p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ENTRY */
+
+.entry-section {
+    background:
+    radial-gradient(ellipse at center, rgba(255,101,0,.12), transparent 65%),
+    #141414;
+}
+
+.entry-card {
+    background: #202020;
+    border: 1px solid #373737;
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.entry-card h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.entry-card .subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #414141;
+    border-radius: 5px;
+    background: #151515;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: var(--orange);
+}
+
+.form-group input::placeholder {
+    color: #777;
+}
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #aaa;
+    font-size: 12px;
+    margin: 20px 0;
+}
+
+.consent input {
+    margin-top: 4px;
+}
+
+.form-submit {
+    width: 100%;
+}
+
+.form-message {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #ffb17e;
+    text-align: center;
+}
+
+/* DELIVERY */
+
+.delivery-box {
+    max-width: 750px;
+    margin: auto;
+    background: #191919;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 35px;
+    text-align: center;
+}
+
+.delivery-price {
+    font-size: 54px;
+    color: var(--orange);
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.delivery-box p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* FOOTER */
+
+footer {
+    background: #090909;
+    border-top: 1px solid #292929;
+    padding: 55px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.footer-about p {
+    font-size: 12px;
+    color: #888;
+    max-width: 350px;
+    margin-top: 15px;
+}
+
+.footer-links h4 {
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.footer-links a {
+    display: block;
+    color: #999;
+    font-size: 12px;
+    margin: 9px 0;
+}
+
+.footer-links a:hover {
+    color: var(--orange);
+}
+
+.footer-bottom {
+    border-top: 1px solid #292929;
+    padding-top: 22px;
+    color: #777;
+    font-size: 11px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-grid,
+    .prize-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero-image {
+        max-width: 430px;
+    }
+
+    .benefit-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    section.content-section {
+        padding: 60px 0;
+    }
+
+    .entry-card {
+        padding: 25px 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    CHRISTMAS & NEW YEAR JBL GIVEAWAY
+</div>
+
+<!-- NAVIGATION -->
+<header>
+<nav class="container">
+
+    <a href="index.html" class="logo">
+        JBL<span> GIVEAWAY</span>
+    </a>
+
+    <div class="nav-links">
+        <a href="#prize">The Prize</a>
+        <a href="#how">How It Works</a>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+    </div>
+
+    <a href="#enter" class="nav-button">ENTER NOW</a>
+
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="container hero-grid">
+
+    <div>
+
+        <div class="eyebrow">
+            CHRISTMAS • NEW YEAR • GIVEAWAY
+        </div>
+
+        <h1>
+            MAKE YOUR<br>
+            CHRISTMAS<br>
+            <span>LOUDER.</span>
+        </h1>
+
+        <div class="limited">
+            UP TO 10,000 ELIGIBLE WINNERS
+        </div>
+
+        <p class="hero-description">
+            Celebrate the festive season with a chance
+            to win a JBL portable Bluetooth speaker.
+            Enter our South African Christmas and
+            New Year promotion.
+        </p>
+
+        <a href="#enter" class="primary-button">
+            ENTER THE GIVEAWAY →
+        </a>
+
+        <p class="hero-note">
+            Eligibility, entry limits and winner confirmation
+            are subject to the official competition rules.
+        </p>
+
+    </div>
+
+    <div>
+        <img
+            class="hero-image"
+            src="assets/hero-image.jpeg"
+            alt="JBL portable Bluetooth speaker"
+            onerror="this.src='https://placehold.co/650x500/191919/ff6500?text=JBL+Speaker+Image'">
+    </div>
+
+</div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+
+<div class="container benefit-grid">
+
+    <div class="benefit">
+        <strong>10,000 WINNER LIMIT</strong>
+        <span>Subject to eligible entries</span>
+    </div>
+
+    <div class="benefit">
+        <strong>GENUINE JBL PRIZE</strong>
+        <span>Subject to prize specifications</span>
+    </div>
+
+    <div class="benefit">
+        <strong>SOUTH AFRICA</strong>
+        <span>Nationwide delivery arrangements</span>
+    </div>
+
+</div>
+</section>
+
+<!-- PRIZE -->
+<section class="content-section" id="prize">
+
+<div class="container prize-grid">
+
+    <div>
+        <img
+            class="prize-image"
+            src="assets/jbl-speaker.jpeg"
+            alt="JBL portable speaker"
+            onerror="this.src='https://placehold.co/600x450/191919/ff6500?text=JBL+Portable+Speaker'">
+    </div>
+
+    <div class="prize-info">
+
+        <div class="eyebrow">THE FESTIVE PRIZE</div>
+
+        <h2>
+            SOUND THAT<br>
+            GOES EVERYWHERE.
+        </h2>
+
+        <p>
+            Enjoy your favourite music wherever the
+            holidays take you with a JBL portable
+            Bluetooth speaker.
+        </p>
+
+        <ul class="prize-list">
+            <li>Genuine JBL portable speaker</li>
+            <li>Portable Bluetooth audio</li>
+            <li>Designed for everyday entertainment</li>
+            <li>Perfect for the festive season</li>
+        </ul>
+
+        <br>
+
+        <a href="#enter" class="primary-button">
+            ENTER NOW →
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="content-section" id="how"
+style="background:#151515;">
+
+<div class="container">
+
+    <div class="section-heading">
+        <div class="eyebrow">SIMPLE ENTRY PROCESS</div>
+
+        <h2>HOW IT WORKS</h2>
+
+        <p>
+            Follow the official competition entry process
+            and check your eligibility.
+        </p>
+    </div>
+
+    <div class="steps">
+
+        <div class="step">
+            <div class="step-number">01</div>
+            <h3>Complete Your Entry</h3>
+            <p>
+                Submit your required details through
+                the official competition form.
+            </p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">02</div>
+            <h3>Verify Your Entry</h3>
+            <p>
+                Your entry is checked against the
+                competition eligibility requirements.
+            </p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">03</div>
+            <h3>Confirm Your Prize</h3>
+            <p>
+                Eligible winners receive confirmation
+                and instructions for prize fulfilment.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- ENTRY FORM -->
+<section class="content-section entry-section" id="enter">
+
+<div class="container">
+
+    <div class="section-heading">
+        <div class="eyebrow">YOUR CHANCE TO WIN</div>
+
+        <h2>ENTER THE GIVEAWAY</h2>
+
+        <p>
+            Complete the form to submit your
+            competition entry.
+        </p>
+    </div>
+
+    <div class="entry-card">
+
+        <h2>YOUR ENTRY STARTS HERE</h2>
+
+        <p class="subtitle">
+            Please provide accurate contact information.
+        </p>
+
+        <form id="entryForm">
+
+            <div class="form-group">
+                <label for="fullname">FULL NAME</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">EMAIL ADDRESS</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">MOBILE NUMBER</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+27"
+                    autocomplete="tel"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="province">PROVINCE</label>
+                <select id="province" name="province" required>
+                    <option value="">Select your province</option>
+                    <option>Eastern Cape</option>
+                    <option>Free State</option>
+                    <option>Gauteng</option>
+                    <option>KwaZulu-Natal</option>
+                    <option>Limpopo</option>
+                    <option>Mpumalanga</option>
+                    <option>North West</option>
+                    <option>Northern Cape</option>
+                    <option>Western Cape</option>
+                </select>
+            </div>
+
+            <label class="consent">
+                <input type="checkbox" required>
+                <span>
+                    I confirm that I have read and agree
+                    to the <a href="terms.html"
+                    style="color:#ff6500;">competition terms</a>
+                    and <a href="privacy.html"
+                    style="color:#ff6500;">privacy policy</a>.
+                </span>
+            </label>
+
+            <button type="submit" class="primary-button form-submit">
+                SUBMIT ENTRY →
+            </button>
+
+            <div id="formMessage" class="form-message"
+            role="status" aria-live="polite"></div>
+
+        </form>
+
+        <p style="font-size:11px;color:#777;text-align:center;margin-top:18px;">
+            This form is a demonstration and is not yet
+            connected to the competition database.
+        </p>
+
+    </div>
+</div>
+</section>
+
+<!-- DELIVERY -->
+<section class="content-section">
+
+<div class="container">
+
+    <div class="delivery-box">
+
+        <div class="eyebrow">DELIVERY INFORMATION</div>
+
+        <h2>DELIVERY ACROSS SOUTH AFRICA</h2>
+
+        <div class="delivery-price">R99</div>
+
+        <p>
+            Proposed nationwide delivery fee.
+            Payable only after eligibility and winning
+            status have been independently verified,
+            and where authorized by the promotion terms.
+        </p>
+
+    </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div class="footer-about">
+
+            <a href="index.html" class="logo">
+                JBL<span> GIVEAWAY</span>
+            </a>
+
+            <p>
+                An independent Christmas and New Year
+                promotional website. Promotion organizer,
+                prize details and authorization must be
+                disclosed in the official competition rules.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h4>QUICK LINKS</h4>
+
+            <a href="#prize">The Prize</a>
+            <a href="#how">How It Works</a>
+            <a href="#enter">Enter Giveaway</a>
+
+        </div>
+
+        <div class="footer-links">
+
+            <h4>INFORMATION</h4>
+
+            <a href="about.html">About</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy.html">Privacy Policy</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 Christmas & New Year JBL Giveaway.
+
+        <br>
+
+        JBL is a trademark of its respective owner.
+        Use of JBL branding requires appropriate authorization.
+
+        <br>
+
+        This independent promotion is not affiliated with,
+        sponsored by, or endorsed by Takealot or JBL unless
+        expressly authorized and disclosed in the official terms.
+
+    </div>
+
+</div>
+</footer>
+
+<script>
+const entryForm = document.getElementById("entryForm");
+
+entryForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const message = document.getElementById("formMessage");
+
+    message.textContent =
+        "The entry system is not connected yet. Please try again when the official competition entry service is available.";
+
+});
+</script>
+
+</body>
+</html>
