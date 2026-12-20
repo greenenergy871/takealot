@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+
+<title>Congratulations | JBL Giveaway</title>
+
+<meta name="description" content="Check your verified JBL giveaway prize status.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --orange: #ff6500;
+    --black: #101010;
+    --dark: #1b1b1b;
+    --muted: #aaa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--black);
+    color: white;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.announcement {
+    background: var(--orange);
+    text-align: center;
+    padding: 10px;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+header {
+    border-bottom: 1px solid #292929;
+}
+
+nav {
+    max-width: 1150px;
+    width: 90%;
+    height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.back-link {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 18px;
+    background:
+        radial-gradient(ellipse at 50% 40%, rgba(255,101,0,.18), transparent 55%),
+        #101010;
+}
+
+.card {
+    width: 100%;
+    max-width: 650px;
+    background: #1c1c1c;
+    border: 1px solid #393939;
+    border-radius: 15px;
+    padding: 45px 38px;
+    text-align: center;
+    box-shadow: 0 25px 80px rgba(0,0,0,.4);
+}
+
+.icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    background: rgba(255,101,0,.14);
+    border: 1px solid rgba(255,101,0,.5);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(35px, 7vw, 55px);
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+h1 span {
+    color: var(--orange);
+}
+
+.description {
+    color: #bbb;
+    font-size: 14px;
+    max-width: 470px;
+    margin: 0 auto 28px;
+}
+
+.winner-box {
+    background: #282018;
+    border: 1px solid #694022;
+    padding: 23px;
+    border-radius: 9px;
+    margin-bottom: 28px;
+}
+
+.winner-box strong {
+    display: block;
+    font-size: 18px;
+    color: #ff995d;
+    margin-bottom: 7px;
+}
+
+.winner-box p {
+    color: #ccc;
+    font-size: 12px;
+}
+
+.prize-image {
+    width: 100%;
+    max-width: 330px;
+    margin: 0 auto 25px;
+    display: block;
+    border-radius: 8px;
+}
+
+.next-steps {
+    text-align: left;
+    background: #141414;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.next-steps h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.next-steps p {
+    color: #aaa;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.next-steps span {
+    color: var(--orange);
+    font-weight: 900;
+    margin-right: 9px;
+}
+
+.primary-button {
+    display: block;
+    width: 100%;
+    padding: 17px;
+    background: var(--orange);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.primary-button:hover {
+    background: #e85b00;
+    transform: translateY(-2px);
+}
+
+.primary-button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.small-note {
+    color: #777;
+    font-size: 10px;
+    margin-top: 18px;
+}
+
+.status-message {
+    padding: 18px;
+    border-radius: 7px;
+    background: #252525;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+footer {
+    background: #090909;
+    border-top: 1px solid #292929;
+    padding: 25px 15px;
+    text-align: center;
+    color: #777;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+@media(max-width: 600px) {
+    .card {
+        padding: 32px 20px;
+    }
+
+    nav {
+        height: 65px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    h1 {
+        letter-spacing: -1px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+CHRISTMAS & NEW YEAR JBL GIVEAWAY
+</div>
+
+<header>
+<nav>
+
+    <a href="index.html" class="logo">
+        JBL<span> GIVEAWAY</span>
+    </a>
+
+    <a href="index.html" class="back-link">
+        HOME
+    </a>
+
+</nav>
+</header>
+
+<main class="hero">
+
+<div class="card">
+
+    <!-- VERIFYING -->
+    <div id="loading">
+
+        <div class="icon">🎁</div>
+
+        <div class="eyebrow">
+            PLEASE WAIT
+        </div>
+
+        <h1>
+            VERIFYING<br>
+            YOUR ENTRY
+        </h1>
+
+        <p class="description">
+            We are checking your secure competition
+            claim. Please do not close this page.
+        </p>
+
+        <div class="status-message">
+            Verifying your competition status...
+        </div>
+
+    </div>
+
+    <!-- VERIFIED WINNER -->
+    <div id="winner" class="hidden">
+
+        <div class="icon">🏆</div>
+
+        <div class="eyebrow">
+            WINNER CONFIRMED
+        </div>
+
+        <h1>
+            CONGRATULATIONS!<br>
+            <span>YOU WON!</span>
+        </h1>
+
+        <p class="description">
+            Your competition entry has been verified.
+            You have been confirmed as an eligible
+            winner of the JBL Christmas and New Year giveaway.
+        </p>
+
+        <div class="winner-box">
+
+            <strong>YOU HAVE WON A JBL SPEAKER!</strong>
+
+            <p>
+                Your prize has been reserved under
+                your verified competition claim.
+            </p>
+
+        </div>
+
+        <img
+            src="assets/jbl-speaker.jpeg"
+            alt="JBL portable speaker"
+            class="prize-image">
+
+        <div class="next-steps">
+
+            <h3>NEXT STEP: ARRANGE DELIVERY</h3>
+
+            <p>
+                <span>01</span>
+                Enter your delivery information.
+            </p>
+
+            <p>
+                <span>02</span>
+                Review the delivery charge and terms.
+            </p>
+
+            <p>
+                <span>03</span>
+                Complete payment through the
+                authorized payment provider, if applicable.
+            </p>
+
+        </div>
+
+        <button
+            id="continueButton"
+            class="primary-button">
+
+            CONTINUE TO DELIVERY →
+
+        </button>
+
+        <p class="small-note">
+            Your winning status has been verified.
+            Delivery is subject to the official
+            competition fulfilment terms.
+        </p>
+
+    </div>
+
+    <!-- NOT A WINNER -->
+    <div id="notWinner" class="hidden">
+
+        <div class="icon">ℹ️</div>
+
+        <div class="eyebrow">
+            ENTRY UPDATE
+        </div>
+
+        <h1>
+            ENTRY<br>
+            <span>NOT CONFIRMED</span>
+        </h1>
+
+        <p class="description" id="notWinnerMessage">
+            Your entry has not been confirmed as a
+            winning entry. Please follow the official
+            competition instructions.
+        </p>
+
+        <a href="index.html" class="primary-button">
+            RETURN HOME
+        </a>
+
+    </div>
+
+    <!-- VERIFICATION ERROR -->
+    <div id="error" class="hidden">
+
+        <div class="icon">!</div>
+
+        <div class="eyebrow">
+            VERIFICATION REQUIRED
+        </div>
+
+        <h1>
+            WE COULDN'T<br>
+            <span>VERIFY YOUR CLAIM</span>
+        </h1>
+
+        <p class="description" id="errorMessage">
+            Your claim could not be verified.
+            Please return to the official entry
+            process or contact the promotion organizer.
+        </p>
+
+        <a href="enter.html" class="primary-button">
+            RETURN TO ENTRY
+        </a>
+
+    </div>
+
+</div>
+</main>
+
+<footer>
+
+    © 2026 Christmas & New Year JBL Giveaway.
+
+    <br>
+
+    JBL is a trademark of its respective owner.
+    Promotion affiliation and branding require authorization.
+
+</footer>
+
+<script>
+
+/*
+====================================================
+SUPABASE CONFIGURATION
+====================================================
+
+Use the same Supabase project as enter.html.
+
+The backend must verify the claim token and return
+the actual winning status.
+
+Never trust a URL parameter alone to prove a win.
+*/
+
+const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+
+const VERIFY_ENDPOINT =
+    "/functions/v1/verify-giveaway-claim";
+
+const loading = document.getElementById("loading");
+const winner = document.getElementById("winner");
+const notWinner = document.getElementById("notWinner");
+const error = document.getElementById("error");
+
+const continueButton =
+    document.getElementById("continueButton");
+
+function showSection(section) {
+
+    loading.classList.add("hidden");
+    winner.classList.add("hidden");
+    notWinner.classList.add("hidden");
+    error.classList.add("hidden");
+
+    section.classList.remove("hidden");
+}
+
+async function verifyWinner() {
+
+    const params = new URLSearchParams(
+        window.location.search
+    );
+
+    const claimToken = params.get("claim");
+
+    if (!claimToken) {
+        document.getElementById("errorMessage").textContent =
+            "No secure competition claim was provided.";
+
+        showSection(error);
+        return;
+    }
+
+    if (
+        SUPABASE_URL.includes("YOUR_SUPABASE") ||
+        SUPABASE_ANON_KEY.includes("YOUR_SUPABASE")
+    ) {
+        document.getElementById("errorMessage").textContent =
+            "The secure verification service has not been configured yet.";
+
+        showSection(error);
+        return;
+    }
+
+    try {
+
+        const response = await fetch(
+            SUPABASE_URL.replace(/\/$/, "") + VERIFY_ENDPOINT,
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json",
+                    "apikey": SUPABASE_ANON_KEY,
+                    "Authorization": "Bearer " + SUPABASE_ANON_KEY
+                },
+
+                body: JSON.stringify({
+                    claim_token: claimToken
+                })
+            }
+        );
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            throw new Error(
+                result.message || "Claim verification failed."
+            );
+        }
+
+        if (result.status === "winner") {
+
+            if (
+                result.delivery_available !== true ||
+                result.claim_id == null
+            ) {
+                throw new Error(
+                    "Your prize status is verified, but delivery is not yet available. Please contact the promotion organizer."
+                );
+            }
+
+            /*
+            Store only a secure claim identifier.
+            The delivery backend must verify it again.
+            */
+
+            sessionStorage.setItem(
+                "giveaway_claim_id",
+                String(result.claim_id)
+            );
+
+            showSection(winner);
+
+            continueButton.onclick = function() {
+
+                window.location.href = "delivery.html";
+
+            };
+
+        } else if (
+            result.status === "not_winner" ||
+            result.status === "pending"
+        ) {
+
+            document.getElementById(
+                "notWinnerMessage"
+            ).textContent =
+                result.message ||
+                "Your entry is not currently confirmed as a winning entry.";
+
+            showSection(notWinner);
+
+        } else {
+
+            throw new Error(
+                "The verification service returned an unexpected status."
+            );
+
+        }
+
+    } catch (err) {
+
+        document.getElementById("errorMessage").textContent =
+            err.message ||
+            "Unable to verify your claim. Please try again later.";
+
+        showSection(error);
+
+    }
+}
+
+verifyWinner();
+
+</script>
+
+</body>
+</html>
