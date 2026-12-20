@@ -2,617 +2,530 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101010">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061426">
 
-<title>Congratulations | JBL Giveaway</title>
+  <title>Congratulations | iPhone 17 Reward</title>
 
-<meta name="description" content="Check your verified JBL giveaway prize status.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-
-:root {
-    --orange: #ff6500;
-    --black: #101010;
-    --dark: #1b1b1b;
-    --muted: #aaa;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Inter', sans-serif;
-    background: var(--black);
-    color: white;
-    line-height: 1.6;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-.announcement {
-    background: var(--orange);
-    text-align: center;
-    padding: 10px;
-    font-size: 11px;
-    font-weight: 900;
-    letter-spacing: 1px;
-}
-
-header {
-    border-bottom: 1px solid #292929;
-}
-
-nav {
-    max-width: 1150px;
-    width: 90%;
-    height: 75px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    font-size: 25px;
-    font-weight: 900;
-    letter-spacing: -1px;
-}
-
-.logo span {
-    color: var(--orange);
-}
-
-.back-link {
-    color: #aaa;
-    font-size: 12px;
-}
-
-.hero {
-    min-height: 80vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 55px 18px;
-    background:
-        radial-gradient(ellipse at 50% 40%, rgba(255,101,0,.18), transparent 55%),
-        #101010;
-}
-
-.card {
-    width: 100%;
-    max-width: 650px;
-    background: #1c1c1c;
-    border: 1px solid #393939;
-    border-radius: 15px;
-    padding: 45px 38px;
-    text-align: center;
-    box-shadow: 0 25px 80px rgba(0,0,0,.4);
-}
-
-.icon {
-    width: 80px;
-    height: 80px;
-    margin: 0 auto 24px;
-    background: rgba(255,101,0,.14);
-    border: 1px solid rgba(255,101,0,.5);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 40px;
-}
-
-.eyebrow {
-    color: var(--orange);
-    font-size: 11px;
-    font-weight: 900;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
-}
-
-h1 {
-    font-size: clamp(35px, 7vw, 55px);
-    font-weight: 900;
-    line-height: 1.08;
-    letter-spacing: -2px;
-    margin-bottom: 18px;
-}
-
-h1 span {
-    color: var(--orange);
-}
-
-.description {
-    color: #bbb;
-    font-size: 14px;
-    max-width: 470px;
-    margin: 0 auto 28px;
-}
-
-.winner-box {
-    background: #282018;
-    border: 1px solid #694022;
-    padding: 23px;
-    border-radius: 9px;
-    margin-bottom: 28px;
-}
-
-.winner-box strong {
-    display: block;
-    font-size: 18px;
-    color: #ff995d;
-    margin-bottom: 7px;
-}
-
-.winner-box p {
-    color: #ccc;
-    font-size: 12px;
-}
-
-.prize-image {
-    width: 100%;
-    max-width: 330px;
-    margin: 0 auto 25px;
-    display: block;
-    border-radius: 8px;
-}
-
-.next-steps {
-    text-align: left;
-    background: #141414;
-    border-radius: 8px;
-    padding: 22px;
-    margin-bottom: 25px;
-}
-
-.next-steps h3 {
-    font-size: 14px;
-    margin-bottom: 15px;
-}
-
-.next-steps p {
-    color: #aaa;
-    font-size: 12px;
-    margin: 10px 0;
-}
-
-.next-steps span {
-    color: var(--orange);
-    font-weight: 900;
-    margin-right: 9px;
-}
-
-.primary-button {
-    display: block;
-    width: 100%;
-    padding: 17px;
-    background: var(--orange);
-    color: white;
-    border: none;
-    border-radius: 5px;
-    font-size: 14px;
-    font-weight: 900;
-    cursor: pointer;
-    transition: .2s;
-}
-
-.primary-button:hover {
-    background: #e85b00;
-    transform: translateY(-2px);
-}
-
-.primary-button:disabled {
-    opacity: .5;
-    cursor: not-allowed;
-    transform: none;
-}
-
-.small-note {
-    color: #777;
-    font-size: 10px;
-    margin-top: 18px;
-}
-
-.status-message {
-    padding: 18px;
-    border-radius: 7px;
-    background: #252525;
-    color: #ddd;
-    font-size: 13px;
-}
-
-.hidden {
-    display: none !important;
-}
-
-footer {
-    background: #090909;
-    border-top: 1px solid #292929;
-    padding: 25px 15px;
-    text-align: center;
-    color: #777;
-    font-size: 11px;
-    line-height: 1.8;
-}
-
-@media(max-width: 600px) {
-    .card {
-        padding: 32px 20px;
+  <style>
+    :root {
+      --navy: #061426;
+      --navy-light: #0D2948;
+      --blue: #168BFF;
+      --cyan: #75C5FF;
+      --orange: #FF7518;
+      --white: #FFFFFF;
+      --muted: #A8B8CA;
+      --green: #27C77A;
     }
 
-    nav {
-        height: 65px;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: white;
+      background:
+        radial-gradient(ellipse at 50% 15%, rgba(0,132,255,.25), transparent 45%),
+        linear-gradient(145deg, #061426, #0A2340 60%, #061426);
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 20px 6%;
+      border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+
+    .header-inner {
+      max-width: 1050px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
 
     .logo {
-        font-size: 20px;
+      font-size: 23px;
+      font-weight: 900;
+      letter-spacing: -1px;
+      text-decoration: none;
+      color: white;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .home-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 55px 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 650px;
+      padding: 45px 35px;
+      text-align: center;
+      border-radius: 22px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(12,35,61,.88);
+      box-shadow: 0 25px 80px rgba(0,0,0,.3);
+      animation: appear .7s ease;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .icon-circle {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      margin: 0 auto 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(39,199,122,.13);
+      border: 1px solid rgba(39,199,122,.4);
+      color: var(--green);
+      font-size: 38px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 7px 14px;
+      border: 1px solid rgba(117,197,255,.3);
+      background: rgba(22,139,255,.1);
+      color: var(--cyan);
+      border-radius: 30px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      margin-bottom: 18px;
     }
 
     h1 {
-        letter-spacing: -1px;
+      font-size: clamp(32px, 6vw, 49px);
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      margin-bottom: 15px;
     }
-}
 
-</style>
+    h1 span {
+      color: var(--cyan);
+    }
+
+    .description {
+      max-width: 480px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .prize-image {
+      display: block;
+      width: 100%;
+      max-width: 300px;
+      max-height: 240px;
+      object-fit: contain;
+      margin: 20px auto;
+      filter: drop-shadow(0 15px 30px rgba(0,132,255,.3));
+    }
+
+    .claim-box {
+      margin: 25px 0;
+      padding: 18px;
+      background: rgba(255,255,255,.045);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 12px;
+      text-align: left;
+    }
+
+    .claim-label {
+      color: var(--muted);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 7px;
+    }
+
+    .claim-reference {
+      font-size: 15px;
+      font-weight: 800;
+      overflow-wrap: anywhere;
+      color: var(--cyan);
+    }
+
+    .button {
+      display: block;
+      width: 100%;
+      border: none;
+      border-radius: 9px;
+      padding: 17px;
+      background: linear-gradient(90deg,#168BFF,#00549F);
+      color: white;
+      font-size: 15px;
+      font-weight: 900;
+      cursor: pointer;
+      text-decoration: none;
+      transition: .2s;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(22,139,255,.2);
+    }
+
+    .button:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .message {
+      padding: 16px;
+      border-radius: 10px;
+      margin-top: 20px;
+      font-size: 13px;
+      line-height: 1.6;
+      background: rgba(255,255,255,.06);
+      color: var(--muted);
+    }
+
+    .message.error {
+      background: rgba(220,38,38,.13);
+      border: 1px solid rgba(220,38,38,.3);
+      color: #FFB4B4;
+    }
+
+    .message.success {
+      background: rgba(39,199,122,.1);
+      border: 1px solid rgba(39,199,122,.3);
+      color: #A8F0C8;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .disclaimer {
+      margin-top: 25px;
+      color: #91A4B8;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    footer {
+      padding: 25px 15px;
+      border-top: 1px solid rgba(255,255,255,.1);
+      text-align: center;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    footer a {
+      color: var(--muted);
+      margin: 0 7px;
+    }
+
+    .spinner {
+      display: inline-block;
+      width: 19px;
+      height: 19px;
+      border: 2px solid rgba(255,255,255,.3);
+      border-top-color: white;
+      border-radius: 50%;
+      animation: spin .7s linear infinite;
+      vertical-align: middle;
+      margin-right: 8px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @media(max-width: 520px) {
+      .card {
+        padding: 35px 22px;
+      }
+
+      header {
+        padding: 16px 5%;
+      }
+
+      .logo {
+        font-size: 20px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="announcement">
-CHRISTMAS & NEW YEAR JBL GIVEAWAY
-</div>
-
 <header>
-<nav>
-
+  <div class="header-inner">
     <a href="index.html" class="logo">
-        JBL<span> GIVEAWAY</span>
+      FESTIVE<span>REWARDS</span>
     </a>
 
-    <a href="index.html" class="back-link">
-        HOME
+    <a href="index.html" class="home-link">
+      Home
     </a>
-
-</nav>
+  </div>
 </header>
 
-<main class="hero">
+<main>
+  <section class="card">
 
-<div class="card">
+    <div id="loadingState">
+      <div class="icon-circle">
+        <span class="spinner"></span>
+      </div>
 
-    <!-- VERIFYING -->
-    <div id="loading">
+      <h1>Verifying your <span>claim</span></h1>
 
-        <div class="icon">🎁</div>
+      <p class="description">
+        Please wait while we securely verify your promotion claim.
+      </p>
+    </div>
 
-        <div class="eyebrow">
-            PLEASE WAIT
+    <div id="qualifiedState" class="hidden">
+
+      <div class="icon-circle">✓</div>
+
+      <span class="eyebrow">CLAIM VERIFIED</span>
+
+      <h1>Congratulations!</h1>
+
+      <p class="description">
+        Your qualifying entry has been verified and a prize has been
+        allocated to your claim.
+      </p>
+
+      <img
+        src="assets/iphone image.png"
+        alt="iPhone 17 reward"
+        class="prize-image"
+      >
+
+      <div class="claim-box">
+        <div class="claim-label">Your secure claim reference</div>
+        <div class="claim-reference" id="claimReference">
+          Verified claim
         </div>
+      </div>
 
-        <h1>
-            VERIFYING<br>
-            YOUR ENTRY
-        </h1>
+      <a href="delivery.html" id="continueButton" class="button">
+        CONTINUE TO DELIVERY DETAILS →
+      </a>
 
-        <p class="description">
-            We are checking your secure competition
-            claim. Please do not close this page.
-        </p>
-
-        <div class="status-message">
-            Verifying your competition status...
-        </div>
+      <div class="message success">
+        Your claim has been verified. Continue to submit your delivery
+        information through the secure promotion process.
+      </div>
 
     </div>
 
-    <!-- VERIFIED WINNER -->
-    <div id="winner" class="hidden">
+    <div id="invalidState" class="hidden">
 
-        <div class="icon">🏆</div>
+      <div class="icon-circle">!</div>
 
-        <div class="eyebrow">
-            WINNER CONFIRMED
-        </div>
+      <h1>Claim <span>not verified</span></h1>
 
-        <h1>
-            CONGRATULATIONS!<br>
-            <span>YOU WON!</span>
-        </h1>
+      <p class="description" id="invalidMessage">
+        We could not verify this claim. Please check your claim link
+        or contact the official promotion support team.
+      </p>
 
-        <p class="description">
-            Your competition entry has been verified.
-            You have been confirmed as an eligible
-            winner of the JBL Christmas and New Year giveaway.
-        </p>
-
-        <div class="winner-box">
-
-            <strong>YOU HAVE WON A JBL SPEAKER!</strong>
-
-            <p>
-                Your prize has been reserved under
-                your verified competition claim.
-            </p>
-
-        </div>
-
-        <img
-            src="assets/jbl-speaker.jpeg"
-            alt="JBL portable speaker"
-            class="prize-image">
-
-        <div class="next-steps">
-
-            <h3>NEXT STEP: ARRANGE DELIVERY</h3>
-
-            <p>
-                <span>01</span>
-                Enter your delivery information.
-            </p>
-
-            <p>
-                <span>02</span>
-                Review the delivery charge and terms.
-            </p>
-
-            <p>
-                <span>03</span>
-                Complete payment through the
-                authorized payment provider, if applicable.
-            </p>
-
-        </div>
-
-        <button
-            id="continueButton"
-            class="primary-button">
-
-            CONTINUE TO DELIVERY →
-
-        </button>
-
-        <p class="small-note">
-            Your winning status has been verified.
-            Delivery is subject to the official
-            competition fulfilment terms.
-        </p>
+      <a href="index.html" class="button" style="margin-top:25px;">
+        RETURN TO HOMEPAGE
+      </a>
 
     </div>
 
-    <!-- NOT A WINNER -->
-    <div id="notWinner" class="hidden">
+    <p class="disclaimer">
+      Prize claims are subject to verification and the official promotion
+      terms. Never share passwords, bank details or one-time security
+      codes. No payment is required to verify this claim. This promotion
+      must be accurately identified as independent or authorized, as applicable.
+    </p>
 
-        <div class="icon">ℹ️</div>
-
-        <div class="eyebrow">
-            ENTRY UPDATE
-        </div>
-
-        <h1>
-            ENTRY<br>
-            <span>NOT CONFIRMED</span>
-        </h1>
-
-        <p class="description" id="notWinnerMessage">
-            Your entry has not been confirmed as a
-            winning entry. Please follow the official
-            competition instructions.
-        </p>
-
-        <a href="index.html" class="primary-button">
-            RETURN HOME
-        </a>
-
-    </div>
-
-    <!-- VERIFICATION ERROR -->
-    <div id="error" class="hidden">
-
-        <div class="icon">!</div>
-
-        <div class="eyebrow">
-            VERIFICATION REQUIRED
-        </div>
-
-        <h1>
-            WE COULDN'T<br>
-            <span>VERIFY YOUR CLAIM</span>
-        </h1>
-
-        <p class="description" id="errorMessage">
-            Your claim could not be verified.
-            Please return to the official entry
-            process or contact the promotion organizer.
-        </p>
-
-        <a href="enter.html" class="primary-button">
-            RETURN TO ENTRY
-        </a>
-
-    </div>
-
-</div>
+  </section>
 </main>
 
 <footer>
+  <p>© 2026 Festive Rewards. All rights reserved.</p>
 
-    © 2026 Christmas & New Year JBL Giveaway.
-
-    <br>
-
-    JBL is a trademark of its respective owner.
-    Promotion affiliation and branding require authorization.
-
+  <p style="margin-top:10px;">
+    <a href="terms.html">Terms & Conditions</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="about.html">About</a>
+  </p>
 </footer>
 
 <script>
+  /*
+    SUPABASE CONFIGURATION
 
-/*
-====================================================
-SUPABASE CONFIGURATION
-====================================================
+    Replace these placeholders with your real project values.
 
-Use the same Supabase project as enter.html.
+    Required Edge Function:
+    verify-giveaway-claim
 
-The backend must verify the claim token and return
-the actual winning status.
+    Expected successful response:
+    {
+      "status": "qualified",
+      "claim_id": "unique-claim-id",
+      "claim_reference": "FR-123456",
+      "message": "Your claim has been verified."
+    }
 
-Never trust a URL parameter alone to prove a win.
-*/
+    The backend must validate the claim token, confirm that it
+    belongs to an allocated winner, and check that it is still valid.
+  */
 
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+  const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+  const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
 
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+  const VERIFY_ENDPOINT = "/functions/v1/verify-giveaway-claim";
 
-const VERIFY_ENDPOINT =
-    "/functions/v1/verify-giveaway-claim";
+  const loadingState = document.getElementById("loadingState");
+  const qualifiedState = document.getElementById("qualifiedState");
+  const invalidState = document.getElementById("invalidState");
 
-const loading = document.getElementById("loading");
-const winner = document.getElementById("winner");
-const notWinner = document.getElementById("notWinner");
-const error = document.getElementById("error");
+  const invalidMessage = document.getElementById("invalidMessage");
+  const claimReference = document.getElementById("claimReference");
+  const continueButton = document.getElementById("continueButton");
 
-const continueButton =
-    document.getElementById("continueButton");
+  function showInvalid(message) {
+    loadingState.classList.add("hidden");
+    qualifiedState.classList.add("hidden");
+    invalidState.classList.remove("hidden");
 
-function showSection(section) {
+    invalidMessage.textContent =
+      message || "This claim could not be verified.";
+  }
 
-    loading.classList.add("hidden");
-    winner.classList.add("hidden");
-    notWinner.classList.add("hidden");
-    error.classList.add("hidden");
+  function showQualified(result) {
+    if (!result.claim_id) {
+      throw new Error("The server did not return a valid claim ID.");
+    }
 
-    section.classList.remove("hidden");
-}
+    /*
+      Store only the backend-issued claim ID.
+      The delivery page must verify this ID again on the server.
+    */
 
-async function verifyWinner() {
-
-    const params = new URLSearchParams(
-        window.location.search
+    sessionStorage.setItem(
+      "giveaway_claim_id",
+      result.claim_id
     );
 
-    const claimToken = params.get("claim");
+    claimReference.textContent =
+      result.claim_reference || "Verified claim";
 
-    if (!claimToken) {
-        document.getElementById("errorMessage").textContent =
-            "No secure competition claim was provided.";
+    continueButton.href = "delivery.html";
 
-        showSection(error);
-        return;
+    loadingState.classList.add("hidden");
+    invalidState.classList.add("hidden");
+    qualifiedState.classList.remove("hidden");
+  }
+
+  async function verifyClaim() {
+    const params = new URLSearchParams(window.location.search);
+    const token = params.get("claim");
+
+    if (!token) {
+      showInvalid("Your claim link is incomplete. Please use the original secure claim link.");
+      return;
     }
 
     if (
-        SUPABASE_URL.includes("YOUR_SUPABASE") ||
-        SUPABASE_ANON_KEY.includes("YOUR_SUPABASE")
+      SUPABASE_URL === "YOUR_SUPABASE_PROJECT_URL" ||
+      SUPABASE_ANON_KEY === "YOUR_SUPABASE_PUBLISHABLE_KEY"
     ) {
-        document.getElementById("errorMessage").textContent =
-            "The secure verification service has not been configured yet.";
-
-        showSection(error);
-        return;
+      showInvalid("The promotion verification service has not been configured yet.");
+      return;
     }
 
     try {
+      const response = await fetch(
+        SUPABASE_URL.replace(/\/$/, "") + VERIFY_ENDPOINT,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_ANON_KEY,
+            "Authorization": "Bearer " + SUPABASE_ANON_KEY
+          },
+          body: JSON.stringify({
+            claim_token: token
+          })
+        }
+      );
 
-        const response = await fetch(
-            SUPABASE_URL.replace(/\/$/, "") + VERIFY_ENDPOINT,
-            {
-                method: "POST",
+      let result;
 
-                headers: {
-                    "Content-Type": "application/json",
-                    "apikey": SUPABASE_ANON_KEY,
-                    "Authorization": "Bearer " + SUPABASE_ANON_KEY
-                },
+      try {
+        result = await response.json();
+      } catch {
+        throw new Error("The verification service returned an invalid response.");
+      }
 
-                body: JSON.stringify({
-                    claim_token: claimToken
-                })
-            }
+      if (!response.ok) {
+        throw new Error(
+          result.message || "Unable to verify your claim."
         );
+      }
 
-        const result = await response.json();
+      if (result.status === "qualified") {
+        showQualified(result);
+        return;
+      }
 
-        if (!response.ok) {
-            throw new Error(
-                result.message || "Claim verification failed."
-            );
-        }
+      if (result.status === "expired") {
+        showInvalid("This claim has expired. Please contact the official promotion support team.");
+        return;
+      }
 
-        if (result.status === "winner") {
+      if (result.status === "already_claimed") {
+        showInvalid("This claim has already been used.");
+        return;
+      }
 
-            if (
-                result.delivery_available !== true ||
-                result.claim_id == null
-            ) {
-                throw new Error(
-                    "Your prize status is verified, but delivery is not yet available. Please contact the promotion organizer."
-                );
-            }
+      showInvalid(
+        result.message || "This claim is not eligible for confirmation."
+      );
 
-            /*
-            Store only a secure claim identifier.
-            The delivery backend must verify it again.
-            */
-
-            sessionStorage.setItem(
-                "giveaway_claim_id",
-                String(result.claim_id)
-            );
-
-            showSection(winner);
-
-            continueButton.onclick = function() {
-
-                window.location.href = "delivery.html";
-
-            };
-
-        } else if (
-            result.status === "not_winner" ||
-            result.status === "pending"
-        ) {
-
-            document.getElementById(
-                "notWinnerMessage"
-            ).textContent =
-                result.message ||
-                "Your entry is not currently confirmed as a winning entry.";
-
-            showSection(notWinner);
-
-        } else {
-
-            throw new Error(
-                "The verification service returned an unexpected status."
-            );
-
-        }
-
-    } catch (err) {
-
-        document.getElementById("errorMessage").textContent =
-            err.message ||
-            "Unable to verify your claim. Please try again later.";
-
-        showSection(error);
-
+    } catch (error) {
+      showInvalid(error.message);
     }
-}
+  }
 
-verifyWinner();
-
+  verifyClaim();
 </script>
 
 </body>
