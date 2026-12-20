@@ -2,601 +2,679 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101010">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Submit your entry for the festive iPhone 17 reward promotion.">
+  <title>Enter Now | Festive iPhone 17 Promotion</title>
 
-<title>Enter Giveaway | JBL Christmas & New Year</title>
-
-<meta name="description" content="Enter the JBL Christmas and New Year giveaway. Submit your eligible Takealot order details.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-:root {
-    --orange: #ff6500;
-    --black: #101010;
-    --dark: #191919;
-    --white: #ffffff;
-    --muted: #999999;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Inter', sans-serif;
-    background: var(--black);
-    color: white;
-    line-height: 1.6;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.announcement {
-    background: var(--orange);
-    text-align: center;
-    padding: 10px;
-    font-size: 11px;
-    font-weight: 900;
-    letter-spacing: 1px;
-}
-
-header {
-    border-bottom: 1px solid #292929;
-}
-
-nav {
-    width: 90%;
-    max-width: 1150px;
-    margin: auto;
-    height: 75px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    font-size: 25px;
-    font-weight: 900;
-    letter-spacing: -1px;
-}
-
-.logo span {
-    color: var(--orange);
-}
-
-.back-link {
-    color: #aaa;
-    font-size: 13px;
-}
-
-.back-link:hover {
-    color: var(--orange);
-}
-
-.main {
-    min-height: 85vh;
-    padding: 65px 20px;
-    background:
-        radial-gradient(ellipse at 50% 10%, rgba(255,101,0,.15), transparent 55%),
-        #101010;
-}
-
-.form-card {
-    max-width: 570px;
-    margin: auto;
-    background: #1b1b1b;
-    border: 1px solid #333;
-    border-radius: 12px;
-    padding: 38px;
-    box-shadow: 0 20px 60px rgba(0,0,0,.35);
-}
-
-.eyebrow {
-    text-align: center;
-    color: var(--orange);
-    font-weight: 900;
-    font-size: 11px;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
-}
-
-h1 {
-    text-align: center;
-    font-size: 34px;
-    line-height: 1.2;
-    font-weight: 900;
-    letter-spacing: -1px;
-    margin-bottom: 12px;
-}
-
-.subtitle {
-    color: #aaa;
-    text-align: center;
-    font-size: 13px;
-    margin-bottom: 30px;
-}
-
-.prize-banner {
-    background: #292019;
-    border: 1px solid #603319;
-    border-radius: 7px;
-    padding: 15px;
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-.prize-banner strong {
-    color: #ff8b43;
-    display: block;
-    font-size: 14px;
-}
-
-.prize-banner span {
-    font-size: 11px;
-    color: #ccc;
-}
-
-.form-group {
-    margin-bottom: 19px;
-}
-
-label {
-    display: block;
-    font-size: 12px;
-    font-weight: 800;
-    margin-bottom: 8px;
-}
-
-input {
-    width: 100%;
-    padding: 15px;
-    background: #101010;
-    border: 1px solid #414141;
-    border-radius: 5px;
-    outline: none;
-    color: white;
-    font-family: inherit;
-    font-size: 14px;
-}
-
-input:focus {
-    border-color: var(--orange);
-}
-
-input::placeholder {
-    color: #777;
-}
-
-.field-note {
-    color: #888;
-    font-size: 10px;
-    margin-top: 6px;
-}
-
-.consent {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    margin: 23px 0;
-}
-
-.consent input {
-    width: 16px;
-    height: 16px;
-    margin-top: 3px;
-    accent-color: var(--orange);
-}
-
-.consent label {
-    font-weight: 400;
-    color: #aaa;
-    font-size: 11px;
-    line-height: 1.6;
-}
-
-.consent a {
-    color: var(--orange);
-    text-decoration: underline;
-}
-
-.submit-button {
-    width: 100%;
-    padding: 17px;
-    background: var(--orange);
-    border: none;
-    border-radius: 5px;
-    color: white;
-    font-size: 14px;
-    font-weight: 900;
-    cursor: pointer;
-    transition: .2s;
-}
-
-.submit-button:hover {
-    background: #e85b00;
-}
-
-.submit-button:disabled {
-    opacity: .6;
-    cursor: not-allowed;
-}
-
-.message {
-    display: none;
-    padding: 13px;
-    margin-top: 18px;
-    border-radius: 5px;
-    font-size: 12px;
-    text-align: center;
-}
-
-.message.error {
-    display: block;
-    background: #421c1c;
-    color: #ffaaaa;
-}
-
-.message.success {
-    display: block;
-    background: #183a25;
-    color: #a6f0bd;
-}
-
-.security-note {
-    text-align: center;
-    color: #777;
-    font-size: 10px;
-    margin-top: 22px;
-    line-height: 1.8;
-}
-
-footer {
-    background: #090909;
-    border-top: 1px solid #292929;
-    padding: 25px 15px;
-    text-align: center;
-    color: #777;
-    font-size: 11px;
-}
-
-@media(max-width: 600px) {
-    .main {
-        padding: 35px 14px;
+  <style>
+    :root {
+      --blue: #0877C9;
+      --deep-blue: #00549F;
+      --orange: #FF6B00;
+      --background: #F4F6F8;
+      --text: #172B3A;
+      --muted: #64748B;
+      --white: #FFFFFF;
+      --border: #DCE3EA;
     }
 
-    .form-card {
-        padding: 25px 19px;
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--blue);
+    }
+
+    .topbar {
+      background: var(--deep-blue);
+      color: white;
+      text-align: center;
+      padding: 10px 15px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 17px 6%;
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      color: var(--deep-blue);
+      font-size: 25px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--orange);
+    }
+
+    .back-link {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .page {
+      max-width: 1050px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #E5F2FC;
+      color: var(--deep-blue);
+      border-radius: 30px;
+      padding: 7px 15px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      margin-bottom: 15px;
     }
 
     h1 {
-        font-size: 28px;
+      font-size: clamp(30px, 5vw, 45px);
+      line-height: 1.15;
+      margin-bottom: 12px;
+      color: var(--text);
     }
-}
-</style>
+
+    .intro p {
+      max-width: 620px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 25px;
+      align-items: start;
+    }
+
+    .reward-card {
+      background: linear-gradient(145deg, #0877C9, #004B91);
+      color: white;
+      padding: 30px;
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .reward-card img {
+      display: block;
+      width: 100%;
+      max-height: 270px;
+      object-fit: contain;
+      margin: 15px auto;
+    }
+
+    .reward-card .tag {
+      display: inline-block;
+      background: var(--orange);
+      color: white;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .reward-card h2 {
+      font-size: 27px;
+      margin-top: 17px;
+    }
+
+    .reward-card p {
+      color: #E6F3FF;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .steps {
+      margin-top: 25px;
+      border-top: 1px solid rgba(255,255,255,.25);
+      padding-top: 20px;
+    }
+
+    .steps h3 {
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .step {
+      display: flex;
+      gap: 11px;
+      margin: 12px 0;
+      font-size: 13px;
+      color: #F0F7FF;
+    }
+
+    .step-number {
+      background: white;
+      color: var(--deep-blue);
+      border-radius: 50%;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      font-weight: 800;
+    }
+
+    .form-card {
+      background: white;
+      padding: 32px;
+      border-radius: 18px;
+      box-shadow: 0 8px 30px rgba(20, 40, 60, .07);
+    }
+
+    .form-card h2 {
+      font-size: 24px;
+      margin-bottom: 7px;
+    }
+
+    .form-description {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 15px;
+      outline: none;
+      background: white;
+      color: var(--text);
+    }
+
+    input:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(8,119,201,.10);
+    }
+
+    .hint {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .consent {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin: 20px 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .consent input {
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .consent label {
+      font-weight: 400;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: var(--orange);
+      color: white;
+      border: none;
+      border-radius: 9px;
+      padding: 16px;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .submit-btn:hover {
+      background: #E85F00;
+      transform: translateY(-1px);
+    }
+
+    .submit-btn:disabled {
+      opacity: .65;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .message {
+      display: none;
+      padding: 14px;
+      border-radius: 9px;
+      margin-top: 18px;
+      font-size: 14px;
+    }
+
+    .message.success {
+      display: block;
+      background: #E8F7ED;
+      color: #176534;
+    }
+
+    .message.error {
+      display: block;
+      background: #FDECEC;
+      color: #A32121;
+    }
+
+    .security-note {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 18px;
+    }
+
+    .disclaimer {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 25px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer a {
+      margin: 0 8px;
+      text-decoration: none;
+    }
+
+    @media (max-width: 760px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .page {
+        margin: 25px auto;
+      }
+
+      .form-card,
+      .reward-card {
+        padding: 23px;
+      }
+
+      .header-inner {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="announcement">
-CHRISTMAS & NEW YEAR JBL GIVEAWAY
-</div>
+  <div class="topbar">
+    Festive Reward Promotion · Entry subject to eligibility and verification
+  </div>
 
-<header>
-<nav>
-
-    <a href="index.html" class="logo">
-        JBL<span> GIVEAWAY</span>
-    </a>
-
-    <a href="index.html" class="back-link">
-        ← Back to homepage
-    </a>
-
-</nav>
-</header>
-
-<main class="main">
-
-<div class="form-card">
-
-    <div class="eyebrow">
-        FESTIVE SEASON PROMOTION
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Festive<span>Rewards</span></a>
+      <a href="index.html" class="back-link">← Back to homepage</a>
     </div>
+  </header>
 
-    <h1>
-        ENTER THE<br>
-        <span style="color:#ff6500;">GIVEAWAY</span>
-    </h1>
+  <main class="page">
 
-    <p class="subtitle">
-        Submit your details for eligibility verification
-        in the JBL Christmas and New Year promotion.
-    </p>
+    <section class="intro">
+      <span class="eyebrow">Promotion entry</span>
+      <h1>Enter for a chance to receive an iPhone 17</h1>
+      <p>
+        Complete the form below with your contact details and previous
+        order reference. Entries are subject to eligibility checks and
+        the official promotion terms.
+      </p>
+    </section>
 
-    <div class="prize-banner">
-        <strong>WIN A JBL PORTABLE SPEAKER</strong>
-        <span>Up to 10,000 eligible winners, subject to official terms.</span>
-    </div>
+    <section class="content">
 
-    <form id="entryForm">
+      <div class="reward-card">
+        <span class="tag">Featured reward</span>
 
-        <div class="form-group">
+        <img
+          src="assets/iphone image.png"
+          alt="iPhone 17 featured reward"
+          onerror="this.style.display='none'"
+        >
 
-            <label for="fullname">FULL NAME</label>
+        <h2>iPhone 17</h2>
+        <p>
+          Submit your entry for consideration in the festive reward
+          promotion. Eligibility and any award are subject to verification.
+        </p>
 
-            <input
-                type="text"
-                id="fullname"
-                name="fullname"
-                placeholder="Enter your full name"
-                autocomplete="name"
-                minlength="2"
-                maxlength="100"
-                required>
+        <div class="steps">
+          <h3>How to enter</h3>
 
+          <div class="step">
+            <span class="step-number">1</span>
+            <span>Complete the entry form with accurate details.</span>
+          </div>
+
+          <div class="step">
+            <span class="step-number">2</span>
+            <span>Your entry and order reference are checked.</span>
+          </div>
+
+          <div class="step">
+            <span class="step-number">3</span>
+            <span>Eligible participants are contacted through the official promotion channels.</span>
+          </div>
         </div>
+      </div>
 
-        <div class="form-group">
+      <div class="form-card">
+        <h2>Complete your entry</h2>
+        <p class="form-description">
+          Please provide accurate information. Do not enter your account
+          password, payment card details or one-time security codes.
+        </p>
 
-            <label for="email">EMAIL ADDRESS</label>
+        <form id="entryForm">
 
+          <div class="form-group">
+            <label for="fullName">Full name</label>
             <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="Enter your email address"
-                autocomplete="email"
-                maxlength="254"
-                required>
+              type="text"
+              id="fullName"
+              name="full_name"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              maxlength="100"
+              required
+            >
+          </div>
 
-        </div>
-
-        <div class="form-group">
-
-            <label for="phone">MOBILE NUMBER</label>
-
+          <div class="form-group">
+            <label for="email">Email address</label>
             <input
-                type="tel"
-                id="phone"
-                name="phone"
-                placeholder="+27 00 000 0000"
-                autocomplete="tel"
-                maxlength="20"
-                required>
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              maxlength="254"
+              required
+            >
+          </div>
 
-        </div>
-
-        <div class="form-group">
-
-            <label for="orderNumber">
-                PREVIOUS TAKEALOT ORDER NUMBER
-            </label>
-
+          <div class="form-group">
+            <label for="phone">Mobile number</label>
             <input
-                type="text"
-                id="orderNumber"
-                name="orderNumber"
-                placeholder="Enter your previous order number"
-                maxlength="100"
-                autocomplete="off"
-                required>
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Enter your mobile number"
+              autocomplete="tel"
+              maxlength="25"
+              required
+            >
+          </div>
 
-            <p class="field-note">
-                Used only for eligibility verification
-                where authorized by the promotion organizer.
-            </p>
-
-        </div>
-
-        <div class="consent">
-
+          <div class="form-group">
+            <label for="orderNumber">Previous Takealot order number</label>
             <input
-                type="checkbox"
-                id="consent"
-                name="consent"
-                required>
+              type="text"
+              id="orderNumber"
+              name="order_number"
+              placeholder="Enter your order reference"
+              maxlength="80"
+              required
+            >
+            <span class="hint">
+              Enter only the order reference. Never provide your Takealot password.
+            </span>
+          </div>
 
+          <div class="consent">
+            <input type="checkbox" id="consent" required>
             <label for="consent">
-                I confirm that the information provided is
-                accurate and that I have read and accepted
-                the <a href="terms.html">competition terms</a>
-                and <a href="privacy.html">privacy policy</a>.
+              I confirm that the information I have provided is accurate.
+              I have read the
+              <a href="terms.html" target="_blank" rel="noopener">promotion terms</a>
+              and
+              <a href="privacy.html" target="_blank" rel="noopener">privacy notice</a>,
+              and consent to my information being used to process and verify
+              this entry.
             </label>
+          </div>
 
-        </div>
+          <button type="submit" class="submit-btn" id="submitButton">
+            Submit My Entry →
+          </button>
 
-        <button
-            type="submit"
-            class="submit-button"
-            id="submitButton">
+          <div id="formMessage" class="message" role="status" aria-live="polite"></div>
 
-            SUBMIT MY ENTRY →
+        </form>
 
-        </button>
+        <p class="security-note">
+          <span aria-hidden="true">🔒</span>
+          Your information should be handled securely and used only
+          for the purposes explained in the privacy notice.
+        </p>
+      </div>
 
-        <div
-            id="formMessage"
-            class="message"
-            role="status"
-            aria-live="polite">
-        </div>
+    </section>
 
-    </form>
-
-    <div class="security-note">
-        Your entry is subject to verification and the
-        official competition rules.
-
-        <br>
-
-        Never provide your Takealot password,
-        banking password or OTP.
+    <div class="disclaimer">
+      <strong>Important promotion information:</strong>
+      Submitting this form does not guarantee a prize. All entries are
+      subject to eligibility checks and the official promotion terms.
+      Any prize award and delivery arrangements will be confirmed directly
+      with verified recipients. No payment is required to submit this entry.
+      Do not send passwords, card details or verification codes through
+      this form. Use of Takealot's name or branding requires the relevant
+      written authorization. Unless expressly authorized, this promotion
+      is independent and is not sponsored, endorsed or administered by Takealot.
     </div>
 
-</div>
-</main>
+  </main>
 
-<footer>
+  <footer>
+    <p>© 2026 Festive Rewards. All rights reserved.</p>
+    <p style="margin-top:10px;">
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="about.html">About</a>
+    </p>
+  </footer>
 
-    © 2026 Christmas & New Year JBL Giveaway.
+  <script>
+    /*
+      SUPABASE SETUP
 
-    <br>
+      Replace these two placeholders with your actual Supabase project URL
+      and publishable/anon key.
 
-    Independent promotion. Takealot and JBL branding
-    may only be used with appropriate authorization.
+      Your submit-giveaway-entry Edge Function must be deployed before
+      this form can successfully submit entries.
+    */
 
-</footer>
+    const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+    const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
 
-<script type="module">
+    const ENTRY_ENDPOINT =
+      "/functions/v1/submit-giveaway-entry";
 
-/*
-==================================================
-SUPABASE CONFIGURATION
-==================================================
+    const form = document.getElementById("entryForm");
+    const submitButton = document.getElementById("submitButton");
+    const formMessage = document.getElementById("formMessage");
 
-Replace these placeholders with your Supabase
-project URL and publishable/anon key.
-
-The backend must provide an authorized order
-verification and winner-reservation process.
-
-Never put a service_role key in this file.
-*/
-
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
-
-const ENTRY_ENDPOINT = "/functions/v1/submit-giveaway-entry";
-
-const form = document.getElementById("entryForm");
-const button = document.getElementById("submitButton");
-const message = document.getElementById("formMessage");
-
-function showMessage(text, type) {
-    message.textContent = text;
-    message.className = "message " + type;
-}
-
-form.addEventListener("submit", async function(event) {
-
-    event.preventDefault();
-
-    if (!form.reportValidity()) {
-        return;
+    function showMessage(message, type) {
+      formMessage.textContent = message;
+      formMessage.className = "message " + type;
     }
 
-    if (SUPABASE_URL.includes("YOUR_SUPABASE")) {
+    form.addEventListener("submit", async function(event) {
+      event.preventDefault();
+
+      formMessage.className = "message";
+      formMessage.textContent = "";
+
+      if (!form.reportValidity()) {
+        return;
+      }
+
+      if (
+        SUPABASE_URL === "YOUR_SUPABASE_PROJECT_URL" ||
+        SUPABASE_ANON_KEY === "YOUR_SUPABASE_PUBLISHABLE_KEY"
+      ) {
         showMessage(
-            "The secure entry system is not connected yet. Please try again when registration is available.",
-            "error"
+          "The entry form is not connected yet. Please configure your Supabase URL and publishable key.",
+          "error"
         );
         return;
-    }
+      }
 
-    button.disabled = true;
-    button.textContent = "VERIFYING ENTRY...";
+      const fullName = document.getElementById("fullName").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const orderNumber = document.getElementById("orderNumber").value.trim();
 
-    message.className = "message";
-    message.textContent = "";
+      if (!fullName || !email || !phone || !orderNumber) {
+        showMessage("Please complete all required fields.", "error");
+        return;
+      }
 
-    const entry = {
-        full_name: document.getElementById("fullname").value.trim(),
-        email: document.getElementById("email").value.trim(),
-        phone: document.getElementById("phone").value.trim(),
-        order_number: document.getElementById("orderNumber").value.trim(),
-        consent: document.getElementById("consent").checked
-    };
+      const payload = {
+        full_name: fullName,
+        email: email,
+        phone: phone,
+        order_number: orderNumber,
+        consent: true
+      };
 
-    try {
+      submitButton.disabled = true;
+      submitButton.textContent = "Submitting...";
 
+      try {
         const response = await fetch(
-            SUPABASE_URL.replace(/\/$/, "") + ENTRY_ENDPOINT,
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json",
-                    "apikey": SUPABASE_ANON_KEY,
-                    "Authorization": "Bearer " + SUPABASE_ANON_KEY
-                },
-                body: JSON.stringify(entry)
-            }
+          SUPABASE_URL.replace(/\/$/, "") + ENTRY_ENDPOINT,
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "apikey": SUPABASE_ANON_KEY,
+              "Authorization": "Bearer " + SUPABASE_ANON_KEY
+            },
+            body: JSON.stringify(payload)
+          }
         );
 
-        const result = await response.json();
+        let result = {};
+
+        try {
+          result = await response.json();
+        } catch (_) {
+          result = {};
+        }
 
         if (!response.ok) {
-            throw new Error(
-                result.message || "We could not verify your entry."
-            );
+          throw new Error(
+            result.message ||
+            result.error ||
+            "We could not submit your entry. Please try again."
+          );
         }
 
         /*
-        Only a verified winner may proceed.
-        The server must generate an opaque,
-        secure claim token and validate it
-        again on the congratulations page.
+          Only redirect if the trusted backend explicitly returns
+          a claim URL after its own eligibility verification.
         */
+        if (result.claim_url) {
+          const claimUrl = new URL(result.claim_url, window.location.origin);
 
-        if (result.status === "winner" && result.claim_token) {
+          if (claimUrl.origin !== window.location.origin) {
+            throw new Error("The server returned an invalid claim link.");
+          }
 
-            sessionStorage.setItem(
-                "giveaway_claim_token",
-                result.claim_token
-            );
-
-            window.location.href =
-                "congrats.html?claim=" +
-                encodeURIComponent(result.claim_token);
-
-            return;
+          window.location.href = claimUrl.href;
+          return;
         }
-
-        if (result.status === "not_winner") {
-
-            showMessage(
-                result.message ||
-                "Your entry was received, but it has not been confirmed as a winning entry.",
-                "error"
-            );
-
-        } else {
-
-            showMessage(
-                result.message ||
-                "Your entry is being reviewed. Please check your email for an update.",
-                "success"
-            );
-
-        }
-
-    } catch (error) {
 
         showMessage(
-            error.message ||
-            "Something went wrong. Please try again.",
-            "error"
+          result.message ||
+          "Your entry has been received. It is subject to eligibility verification. Please watch for an update through the official promotion contact channels.",
+          "success"
         );
 
-    } finally {
+        form.reset();
 
-        button.disabled = false;
-        button.textContent = "SUBMIT MY ENTRY →";
+      } catch (error) {
+        showMessage(
+          error.message ||
+          "Something went wrong. Please try again later.",
+          "error"
+        );
 
-    }
-
-});
-
-</script>
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = "Submit My Entry →";
+      }
+    });
+  </script>
 
 </body>
 </html>
