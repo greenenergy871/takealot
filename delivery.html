@@ -36,10 +36,6 @@
       line-height: 1.6;
     }
 
-    a {
-      color: var(--cyan);
-    }
-
     .container {
       width: 92%;
       max-width: 1050px;
@@ -205,9 +201,35 @@
       gap: 14px;
     }
 
-    .notice {
+    .fee-box {
       background: rgba(22,139,255,.09);
-      border: 1px solid rgba(22,139,255,.2);
+      border: 1px solid rgba(22,139,255,.25);
+      padding: 18px;
+      border-radius: 13px;
+      margin: 22px 0;
+    }
+
+    .fee-heading {
+      color: var(--cyan);
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: .5px;
+    }
+
+    .fee-amount {
+      font-size: 34px;
+      font-weight: 800;
+      margin: 5px 0;
+    }
+
+    .fee-description {
+      color: #c4d9ed;
+      font-size: 13px;
+    }
+
+    .notice {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.1);
       padding: 14px;
       border-radius: 11px;
       font-size: 13px;
@@ -285,6 +307,7 @@
 
     footer a {
       margin: 0 8px;
+      color: var(--cyan);
       text-decoration: none;
     }
 
@@ -317,449 +340,476 @@
 
 <body>
 
-  <header>
-    <div class="container">
-      <div class="logo">GIVEAWAY<span>2026</span></div>
-    </div>
-  </header>
+<header>
+  <div class="container">
+    <div class="logo">GIVEAWAY<span>2026</span></div>
+  </div>
+</header>
 
-  <section class="hero">
-    <div class="eyebrow">DELIVERY INFORMATION</div>
-    <h1>Where should we <span>send your prize?</span></h1>
+<section class="hero">
+  <div class="eyebrow">DELIVERY INFORMATION</div>
+  <h1>Where should we <span>send your prize?</span></h1>
+  <p>
+    Enter your delivery details below. Your claim must be verified
+    before delivery information can be submitted.
+  </p>
+</section>
+
+<main class="container content">
+
+  <section class="card product-card">
+
+    <img
+      src="assets/iphone image.png"
+      alt="iPhone 17 prize"
+      class="product-image"
+    >
+
+    <h2>iPhone 17 Giveaway</h2>
+
     <p>
-      Enter your delivery details below. Your claim must be verified
-      by our secure system before delivery information can be submitted.
+      Please provide accurate contact and delivery details.
     </p>
+
+    <div class="status" id="claimStatus">
+      Checking your claim...
+    </div>
+
   </section>
 
-  <main class="container content">
+  <section class="card form-card">
 
-    <section class="card product-card">
-      <img
-        src="assets/iphone image.png"
-        alt="iPhone 17 prize"
-        class="product-image"
-      >
+    <h2>Delivery details</h2>
 
-      <h2>iPhone 17 Giveaway</h2>
+    <p class="form-description">
+      Complete all required fields using the recipient's correct details.
+    </p>
 
-      <p>
-        Please make sure your delivery information is accurate
-        so that an eligible recipient can be contacted.
-      </p>
+    <form id="deliveryForm">
 
-      <div class="status" id="claimStatus">
-        Checking your claim...
-      </div>
-    </section>
-
-    <section class="card form-card">
-      <h2>Delivery details</h2>
-
-      <p class="form-description">
-        Complete all required fields using the recipient's correct details.
-      </p>
-
-      <form id="deliveryForm">
-
-        <div class="field">
-          <label for="fullName">Full name *</label>
-          <input
-            type="text"
-            id="fullName"
-            name="full_name"
-            placeholder="Enter your full name"
-            autocomplete="name"
-            required
-            maxlength="120"
-          >
-        </div>
-
-        <div class="field">
-          <label for="phone">Mobile number *</label>
-          <input
-            type="tel"
-            id="phone"
-            name="phone"
-            placeholder="e.g. 082 123 4567"
-            autocomplete="tel"
-            required
-            maxlength="30"
-          >
-        </div>
-
-        <div class="field">
-          <label for="email">Email address *</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="Enter your email address"
-            autocomplete="email"
-            required
-            maxlength="254"
-          >
-        </div>
-
-        <div class="field">
-          <label for="address">Street address *</label>
-          <input
-            type="text"
-            id="address"
-            name="address"
-            placeholder="House number and street name"
-            autocomplete="street-address"
-            required
-            maxlength="200"
-          >
-        </div>
-
-        <div class="field">
-          <label for="unit">Apartment, building or unit</label>
-          <input
-            type="text"
-            id="unit"
-            name="unit"
-            placeholder="Apartment or unit (optional)"
-            maxlength="120"
-          >
-        </div>
-
-        <div class="grid-fields">
-
-          <div class="field">
-            <label for="city">City / Town *</label>
-            <input
-              type="text"
-              id="city"
-              name="city"
-              placeholder="City or town"
-              autocomplete="address-level2"
-              required
-              maxlength="100"
-            >
-          </div>
-
-          <div class="field">
-            <label for="postalCode">Postal code *</label>
-            <input
-              type="text"
-              id="postalCode"
-              name="postal_code"
-              placeholder="Postal code"
-              autocomplete="postal-code"
-              required
-              maxlength="20"
-            >
-          </div>
-
-        </div>
-
-        <div class="field">
-          <label for="province">Province *</label>
-
-          <select
-            id="province"
-            name="province"
-            autocomplete="address-level1"
-            required
-          >
-            <option value="">Select your province</option>
-            <option value="Eastern Cape">Eastern Cape</option>
-            <option value="Free State">Free State</option>
-            <option value="Gauteng">Gauteng</option>
-            <option value="KwaZulu-Natal">KwaZulu-Natal</option>
-            <option value="Limpopo">Limpopo</option>
-            <option value="Mpumalanga">Mpumalanga</option>
-            <option value="Northern Cape">Northern Cape</option>
-            <option value="North West">North West</option>
-            <option value="Western Cape">Western Cape</option>
-          </select>
-        </div>
-
-        <div class="field">
-          <label for="instructions">Delivery instructions</label>
-          <textarea
-            id="instructions"
-            name="delivery_instructions"
-            placeholder="Gate code, directions or other useful information (optional)"
-            maxlength="500"
-          ></textarea>
-        </div>
-
-        <div class="notice">
-          <strong>Before submitting:</strong>
-          Check that your address and contact details are correct.
-          Submitting this form does not independently confirm a prize
-          or guarantee delivery.
-        </div>
-
-        <button
-          type="submit"
-          class="button"
-          id="submitButton"
-          disabled
+      <div class="field">
+        <label for="fullName">Full name *</label>
+        <input
+          type="text"
+          id="fullName"
+          name="full_name"
+          placeholder="Enter your full name"
+          autocomplete="name"
+          maxlength="120"
+          required
         >
-          Verify claim to continue
-        </button>
+      </div>
 
-        <div id="formMessage" class="message" role="status" aria-live="polite"></div>
+      <div class="field">
+        <label for="phone">Mobile number *</label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="e.g. 082 123 4567"
+          autocomplete="tel"
+          maxlength="30"
+          required
+        >
+      </div>
 
-        <p class="small-print">
-          Your details should only be processed for legitimate claim
-          administration and delivery, in accordance with the privacy policy.
+      <div class="field">
+        <label for="email">Email address *</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email address"
+          autocomplete="email"
+          maxlength="254"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label for="address">Street address *</label>
+        <input
+          type="text"
+          id="address"
+          name="address"
+          placeholder="House number and street name"
+          autocomplete="street-address"
+          maxlength="200"
+          required
+        >
+      </div>
+
+      <div class="field">
+        <label for="unit">Apartment, building or unit</label>
+        <input
+          type="text"
+          id="unit"
+          name="unit"
+          placeholder="Apartment or unit (optional)"
+          maxlength="120"
+        >
+      </div>
+
+      <div class="grid-fields">
+
+        <div class="field">
+          <label for="city">City / Town *</label>
+          <input
+            type="text"
+            id="city"
+            name="city"
+            placeholder="City or town"
+            autocomplete="address-level2"
+            maxlength="100"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="postalCode">Postal code *</label>
+          <input
+            type="text"
+            id="postalCode"
+            name="postal_code"
+            placeholder="Postal code"
+            autocomplete="postal-code"
+            maxlength="20"
+            required
+          >
+        </div>
+
+      </div>
+
+      <div class="field">
+        <label for="province">Province *</label>
+
+        <select
+          id="province"
+          name="province"
+          autocomplete="address-level1"
+          required
+        >
+          <option value="">Select your province</option>
+          <option value="Eastern Cape">Eastern Cape</option>
+          <option value="Free State">Free State</option>
+          <option value="Gauteng">Gauteng</option>
+          <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+          <option value="Limpopo">Limpopo</option>
+          <option value="Mpumalanga">Mpumalanga</option>
+          <option value="Northern Cape">Northern Cape</option>
+          <option value="North West">North West</option>
+          <option value="Western Cape">Western Cape</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="instructions">Delivery instructions</label>
+        <textarea
+          id="instructions"
+          name="delivery_instructions"
+          placeholder="Gate code, directions or other useful information (optional)"
+          maxlength="500"
+        ></textarea>
+      </div>
+
+      <div class="fee-box">
+        <div class="fee-heading">STATED DELIVERY FEE</div>
+        <div class="fee-amount">R199.00</div>
+        <p class="fee-description">
+          South African Rand (ZAR). This fee must be disclosed
+          in the official promotion terms before entry. No payment
+          is collected on this page.
         </p>
+      </div>
 
-      </form>
-    </section>
+      <div class="notice">
+        <strong>Important:</strong>
+        Submitting delivery details does not itself confirm a prize
+        or guarantee delivery. Verify the promotion and its official
+        terms before making any payment. You should never provide
+        your bank card details directly on this form.
+      </div>
 
-  </main>
+      <button
+        type="submit"
+        class="button"
+        id="submitButton"
+        disabled
+      >
+        Verify claim to continue
+      </button>
 
-  <footer>
-    <div class="container">
-      <p>
-        <a href="terms.html">Terms & Conditions</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="about.html">About</a>
+      <div
+        id="formMessage"
+        class="message"
+        role="status"
+        aria-live="polite"
+      ></div>
+
+      <p class="small-print">
+        Your information should only be used for legitimate claim
+        administration and delivery in accordance with the privacy policy.
       </p>
 
-      <p style="margin-top:12px;">
-        This page is not affiliated with or endorsed by Takealot
-        unless expressly authorized in writing.
-      </p>
+    </form>
+  </section>
 
-      <p style="margin-top:8px;">
-        © 2026 Giveaway. All rights reserved.
-      </p>
-    </div>
-  </footer>
+</main>
 
-  <script>
-    // ==========================================
-    // SUPABASE CONFIGURATION
-    // ==========================================
+<footer>
+  <div class="container">
 
-    const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-    const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+    <p>
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="about.html">About</a>
+    </p>
 
-    const VERIFY_ENDPOINT =
-      "/functions/v1/verify-giveaway-claim";
+    <p style="margin-top:12px;">
+      This page is not affiliated with or endorsed by Takealot
+      unless expressly authorized in writing.
+    </p>
 
-    const DELIVERY_ENDPOINT =
-      "/functions/v1/submit-delivery-details";
+    <p style="margin-top:8px;">
+      © 2026 Giveaway. All rights reserved.
+    </p>
 
-    // ==========================================
-    // PAGE ELEMENTS
-    // ==========================================
+  </div>
+</footer>
 
-    const claimStatus = document.getElementById("claimStatus");
-    const deliveryForm = document.getElementById("deliveryForm");
-    const submitButton = document.getElementById("submitButton");
-    const formMessage = document.getElementById("formMessage");
+<script>
+  // ==========================================
+  // SUPABASE CONFIGURATION
+  // ==========================================
 
-    let verifiedClaim = false;
-    let claimId = null;
+  const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+  const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
 
-    // ==========================================
-    // MESSAGE HELPER
-    // ==========================================
+  const VERIFY_ENDPOINT =
+    "/functions/v1/verify-giveaway-claim";
 
-    function showMessage(message, type) {
-      formMessage.className = "message " + type;
-      formMessage.textContent = message;
-    }
+  const DELIVERY_ENDPOINT =
+    "/functions/v1/submit-delivery-details";
 
-    // ==========================================
-    // VERIFY CLAIM WITH SUPABASE
-    // ==========================================
+  // ==========================================
+  // PAGE ELEMENTS
+  // ==========================================
 
-    async function verifyClaim() {
-      claimId = sessionStorage.getItem("giveaway_claim_id");
+  const claimStatus = document.getElementById("claimStatus");
+  const deliveryForm = document.getElementById("deliveryForm");
+  const submitButton = document.getElementById("submitButton");
+  const formMessage = document.getElementById("formMessage");
 
-      if (!claimId) {
-        claimStatus.textContent =
-          "No claim reference was found. Please return to the claim verification page.";
+  let verifiedClaim = false;
+  let claimId = null;
 
-        submitButton.disabled = true;
-        submitButton.textContent = "Claim verification required";
-        return;
-      }
+  // ==========================================
+  // MESSAGE HELPER
+  // ==========================================
 
-      if (
-        SUPABASE_URL === "YOUR_SUPABASE_PROJECT_URL" ||
-        SUPABASE_ANON_KEY === "YOUR_SUPABASE_PUBLISHABLE_KEY"
-      ) {
-        claimStatus.textContent =
-          "The secure claim verification service has not been configured.";
+  function showMessage(message, type) {
+    formMessage.className = "message " + type;
+    formMessage.textContent = message;
+  }
 
-        showMessage(
-          "The website administrator must configure the Supabase connection before delivery details can be submitted.",
-          "error"
-        );
+  // ==========================================
+  // VERIFY CLAIM
+  // ==========================================
 
-        return;
-      }
+  async function verifyClaim() {
 
-      try {
-        const response = await fetch(
-          SUPABASE_URL + VERIFY_ENDPOINT,
-          {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              "apikey": SUPABASE_ANON_KEY,
-              "Authorization": "Bearer " + SUPABASE_ANON_KEY
-            },
-            body: JSON.stringify({
-              claim_id: claimId
-            })
-          }
-        );
+    claimId = sessionStorage.getItem("giveaway_claim_id");
 
-        const result = await response.json();
-
-        if (
-          !response.ok ||
-          result.status !== "qualified"
-        ) {
-          claimStatus.textContent =
-            "Your claim could not be verified.";
-
-          showMessage(
-            result.message ||
-            "This claim is invalid, expired or not eligible for delivery.",
-            "error"
-          );
-
-          submitButton.disabled = true;
-          return;
-        }
-
-        verifiedClaim = true;
-
-        claimStatus.textContent =
-          "Your claim has been verified. You may enter your delivery details.";
-
-        submitButton.disabled = false;
-        submitButton.textContent = "Submit delivery details";
-
-        showMessage(
-          "Claim verification successful. Please complete the delivery form.",
-          "success"
-        );
-
-      } catch (error) {
-        claimStatus.textContent =
-          "Unable to connect to the verification service.";
-
-        showMessage(
-          "Please try again later. Your claim has not been verified.",
-          "error"
-        );
-      }
-    }
-
-    // ==========================================
-    // SUBMIT DELIVERY DETAILS
-    // ==========================================
-
-    deliveryForm.addEventListener("submit", async function(event) {
-      event.preventDefault();
-
-      if (!verifiedClaim || !claimId) {
-        showMessage(
-          "Your claim must be verified before submitting delivery details.",
-          "error"
-        );
-        return;
-      }
-
-      if (!deliveryForm.reportValidity()) {
-        return;
-      }
+    if (!claimId) {
+      claimStatus.textContent =
+        "No claim reference was found. Please return to the claim verification page.";
 
       submitButton.disabled = true;
-      submitButton.textContent = "Submitting...";
+      submitButton.textContent = "Claim verification required";
+      return;
+    }
+
+    if (
+      SUPABASE_URL === "YOUR_SUPABASE_PROJECT_URL" ||
+      SUPABASE_ANON_KEY === "YOUR_SUPABASE_PUBLISHABLE_KEY"
+    ) {
+      claimStatus.textContent =
+        "Secure claim verification is not configured.";
 
       showMessage(
-        "Securely submitting your delivery information...",
-        "info"
+        "The website administrator must configure Supabase before this form can be used.",
+        "error"
       );
 
-      const deliveryDetails = {
-        claim_id: claimId,
-        full_name: document.getElementById("fullName").value.trim(),
-        phone: document.getElementById("phone").value.trim(),
-        email: document.getElementById("email").value.trim(),
-        address: document.getElementById("address").value.trim(),
-        unit: document.getElementById("unit").value.trim(),
-        city: document.getElementById("city").value.trim(),
-        postal_code: document.getElementById("postalCode").value.trim(),
-        province: document.getElementById("province").value,
-        delivery_instructions:
-          document.getElementById("instructions").value.trim()
-      };
+      return;
+    }
 
-      try {
-        const response = await fetch(
-          SUPABASE_URL + DELIVERY_ENDPOINT,
-          {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              "apikey": SUPABASE_ANON_KEY,
-              "Authorization": "Bearer " + SUPABASE_ANON_KEY
-            },
-            body: JSON.stringify(deliveryDetails)
-          }
-        );
+    try {
 
-        const result = await response.json();
-
-        if (!response.ok || result.status !== "received") {
-          throw new Error(
-            result.message ||
-            "Your delivery information could not be submitted."
-          );
+      const response = await fetch(
+        SUPABASE_URL + VERIFY_ENDPOINT,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_ANON_KEY,
+            "Authorization": "Bearer " + SUPABASE_ANON_KEY
+          },
+          body: JSON.stringify({
+            claim_id: claimId
+          })
         }
+      );
+
+      const result = await response.json();
+
+      if (!response.ok || result.status !== "qualified") {
+
+        claimStatus.textContent =
+          "Your claim could not be verified.";
 
         showMessage(
           result.message ||
-          "Your delivery information has been received. You will be contacted using the details provided.",
-          "success"
-        );
-
-        submitButton.textContent = "Details submitted";
-
-        // Only redirect to a same-origin confirmation page.
-        if (result.confirmation_url) {
-          const destination = new URL(
-            result.confirmation_url,
-            window.location.origin
-          );
-
-          if (destination.origin === window.location.origin) {
-            window.location.assign(destination.href);
-          }
-        }
-
-      } catch (error) {
-        showMessage(
-          error.message || "Something went wrong. Please try again.",
+          "This claim is invalid, expired or not eligible.",
           "error"
         );
 
-        submitButton.disabled = false;
-        submitButton.textContent = "Try again";
+        return;
       }
-    });
 
-    // ==========================================
-    // START CLAIM VERIFICATION
-    // ==========================================
+      verifiedClaim = true;
 
-    verifyClaim();
-  </script>
+      claimStatus.textContent =
+        "Your claim has been verified. You may enter your delivery details.";
+
+      submitButton.disabled = false;
+      submitButton.textContent = "Submit delivery details";
+
+      showMessage(
+        "Claim verification successful. Please complete the form.",
+        "success"
+      );
+
+    } catch (error) {
+
+      claimStatus.textContent =
+        "Unable to connect to the verification service.";
+
+      showMessage(
+        "Please try again later. Your claim has not been verified.",
+        "error"
+      );
+
+    }
+  }
+
+  // ==========================================
+  // SUBMIT DELIVERY DETAILS
+  // ==========================================
+
+  deliveryForm.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    if (!verifiedClaim || !claimId) {
+      showMessage(
+        "Your claim must be verified before submitting delivery details.",
+        "error"
+      );
+      return;
+    }
+
+    if (!deliveryForm.reportValidity()) {
+      return;
+    }
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Submitting...";
+
+    showMessage(
+      "Submitting your delivery information...",
+      "info"
+    );
+
+    const deliveryDetails = {
+      claim_id: claimId,
+      full_name: document.getElementById("fullName").value.trim(),
+      phone: document.getElementById("phone").value.trim(),
+      email: document.getElementById("email").value.trim(),
+      address: document.getElementById("address").value.trim(),
+      unit: document.getElementById("unit").value.trim(),
+      city: document.getElementById("city").value.trim(),
+      postal_code: document.getElementById("postalCode").value.trim(),
+      province: document.getElementById("province").value,
+      delivery_instructions:
+        document.getElementById("instructions").value.trim()
+    };
+
+    try {
+
+      const response = await fetch(
+        SUPABASE_URL + DELIVERY_ENDPOINT,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPABASE_ANON_KEY,
+            "Authorization": "Bearer " + SUPABASE_ANON_KEY
+          },
+          body: JSON.stringify(deliveryDetails)
+        }
+      );
+
+      const result = await response.json();
+
+      if (!response.ok || result.status !== "received") {
+        throw new Error(
+          result.message ||
+          "Your delivery information could not be submitted."
+        );
+      }
+
+      showMessage(
+        result.message ||
+        "Your delivery information has been received. You will be contacted using the details provided.",
+        "success"
+      );
+
+      submitButton.textContent = "Details submitted";
+
+      if (result.confirmation_url) {
+
+        const destination = new URL(
+          result.confirmation_url,
+          window.location.origin
+        );
+
+        if (destination.origin === window.location.origin) {
+          window.location.assign(destination.href);
+        }
+
+      }
+
+    } catch (error) {
+
+      showMessage(
+        error.message || "Something went wrong. Please try again.",
+        "error"
+      );
+
+      submitButton.disabled = false;
+      submitButton.textContent = "Try again";
+
+    }
+
+  });
+
+  // ==========================================
+  // START VERIFICATION
+  // ==========================================
+
+  verifyClaim();
+</script>
 
 </body>
 </html>
