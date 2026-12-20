@@ -2,831 +2,764 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101010">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#061426">
 
-<title>Delivery Details | JBL Giveaway</title>
+  <title>Delivery Details | Giveaway</title>
 
-<meta name="description" content="Submit your delivery information for your verified JBL giveaway prize.">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-:root {
-    --orange: #ff6500;
-    --black: #101010;
-    --dark: #1c1c1c;
-    --muted: #999;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Inter', sans-serif;
-    background: var(--black);
-    color: white;
-    line-height: 1.6;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.announcement {
-    background: var(--orange);
-    text-align: center;
-    padding: 10px;
-    font-size: 11px;
-    font-weight: 900;
-    letter-spacing: 1px;
-}
-
-header {
-    border-bottom: 1px solid #292929;
-}
-
-nav {
-    max-width: 1150px;
-    width: 90%;
-    height: 75px;
-    margin: auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    font-size: 24px;
-    font-weight: 900;
-}
-
-.logo span {
-    color: var(--orange);
-}
-
-.back-link {
-    font-size: 12px;
-    color: #aaa;
-}
-
-main {
-    padding: 55px 15px 75px;
-    background:
-    radial-gradient(ellipse at 50% 0%, rgba(255,101,0,.14), transparent 55%),
-    #101010;
-}
-
-.layout {
-    max-width: 1050px;
-    margin: auto;
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: 25px;
-    align-items: start;
-}
-
-.card {
-    background: #1b1b1b;
-    border: 1px solid #333;
-    border-radius: 11px;
-    padding: 30px;
-}
-
-.eyebrow {
-    color: var(--orange);
-    font-size: 11px;
-    font-weight: 900;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
-}
-
-h1 {
-    font-size: 32px;
-    line-height: 1.2;
-    font-weight: 900;
-    margin-bottom: 12px;
-}
-
-h1 span {
-    color: var(--orange);
-}
-
-.description {
-    color: #aaa;
-    font-size: 13px;
-    margin-bottom: 27px;
-}
-
-.verified {
-    background: #173322;
-    border: 1px solid #28613c;
-    padding: 14px;
-    border-radius: 6px;
-    color: #a6e6b8;
-    font-size: 12px;
-    margin-bottom: 25px;
-}
-
-.form-group {
-    margin-bottom: 18px;
-}
-
-label {
-    display: block;
-    font-size: 12px;
-    font-weight: 700;
-    margin-bottom: 8px;
-}
-
-input, select, textarea {
-    width: 100%;
-    padding: 14px;
-    background: #101010;
-    border: 1px solid #414141;
-    border-radius: 5px;
-    color: white;
-    font-family: inherit;
-    font-size: 13px;
-    outline: none;
-}
-
-input:focus, select:focus, textarea:focus {
-    border-color: var(--orange);
-}
-
-input::placeholder, textarea::placeholder {
-    color: #777;
-}
-
-textarea {
-    resize: vertical;
-    min-height: 90px;
-}
-
-.two-columns {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-}
-
-.submit-button {
-    width: 100%;
-    padding: 17px;
-    border: none;
-    border-radius: 5px;
-    background: var(--orange);
-    color: white;
-    font-size: 13px;
-    font-weight: 900;
-    cursor: pointer;
-    margin-top: 10px;
-}
-
-.submit-button:hover {
-    background: #e85b00;
-}
-
-.submit-button:disabled {
-    opacity: .55;
-    cursor: not-allowed;
-}
-
-.summary {
-    position: sticky;
-    top: 20px;
-}
-
-.product-image {
-    width: 100%;
-    max-width: 260px;
-    display: block;
-    margin: 0 auto 20px;
-    border-radius: 7px;
-}
-
-.summary h2 {
-    font-size: 19px;
-    margin-bottom: 5px;
-}
-
-.summary-description {
-    color: #999;
-    font-size: 12px;
-    margin-bottom: 25px;
-}
-
-.summary-line {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 14px 0;
-    border-bottom: 1px solid #333;
-    font-size: 12px;
-}
-
-.summary-line span:last-child {
-    font-weight: 800;
-}
-
-.total {
-    font-size: 17px;
-    font-weight: 900;
-    padding-top: 20px;
-}
-
-.total span:last-child {
-    color: var(--orange);
-}
-
-.payment-note {
-    margin-top: 20px;
-    color: #999;
-    font-size: 11px;
-    line-height: 1.8;
-}
-
-.message {
-    display: none;
-    margin-top: 18px;
-    padding: 14px;
-    border-radius: 5px;
-    font-size: 12px;
-}
-
-.message.error {
-    display: block;
-    background: #421c1c;
-    color: #ffaaaa;
-}
-
-.message.success {
-    display: block;
-    background: #173322;
-    color: #a6e6b8;
-}
-
-footer {
-    background: #090909;
-    border-top: 1px solid #292929;
-    text-align: center;
-    padding: 25px 15px;
-    color: #777;
-    font-size: 11px;
-}
-
-@media(max-width: 760px) {
-    .layout {
-        grid-template-columns: 1fr;
+  <style>
+    :root {
+      --navy: #061426;
+      --navy-light: #0c2340;
+      --blue: #168bff;
+      --cyan: #75c5ff;
+      --white: #ffffff;
+      --muted: #a9bbce;
+      --green: #28d17c;
+      --red: #ff6262;
     }
 
-    .summary {
-        position: static;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
-    .card {
-        padding: 23px 18px;
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, #12345a 0%, transparent 45%),
+        var(--navy);
+      color: var(--white);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--cyan);
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 55px 15px 35px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 7px 15px;
+      border: 1px solid rgba(117,197,255,.35);
+      background: rgba(22,139,255,.12);
+      border-radius: 30px;
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
     }
 
     h1 {
-        font-size: 27px;
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 1.12;
+      margin-bottom: 15px;
     }
-}
 
-@media(max-width: 420px) {
-    .two-columns {
+    h1 span {
+      color: var(--cyan);
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 25px;
+      align-items: start;
+      padding-bottom: 65px;
+    }
+
+    .card {
+      background: rgba(12,35,64,.88);
+      border: 1px solid rgba(117,197,255,.16);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.22);
+    }
+
+    .product-image {
+      width: 100%;
+      max-width: 280px;
+      display: block;
+      margin: 5px auto 20px;
+      object-fit: contain;
+      filter: drop-shadow(0 15px 30px rgba(22,139,255,.2));
+    }
+
+    .product-card {
+      text-align: center;
+    }
+
+    .product-card h2 {
+      font-size: 23px;
+      margin-bottom: 8px;
+    }
+
+    .product-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .status {
+      margin-top: 22px;
+      padding: 14px;
+      border-radius: 12px;
+      background: rgba(40,209,124,.09);
+      border: 1px solid rgba(40,209,124,.25);
+      color: #a6f1c9;
+      font-size: 13px;
+    }
+
+    .form-card h2 {
+      font-size: 25px;
+      margin-bottom: 6px;
+    }
+
+    .form-description {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .field {
+      margin-bottom: 17px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 7px;
+      color: #e6f1ff;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 14px 15px;
+      border: 1px solid rgba(117,197,255,.2);
+      border-radius: 10px;
+      background: #071a30;
+      color: white;
+      font-size: 15px;
+      outline: none;
+      transition: .2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(22,139,255,.13);
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #71869c;
+    }
+
+    select option {
+      background: #071a30;
+      color: white;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 95px;
+    }
+
+    .grid-fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .notice {
+      background: rgba(22,139,255,.09);
+      border: 1px solid rgba(22,139,255,.2);
+      padding: 14px;
+      border-radius: 11px;
+      font-size: 13px;
+      color: #c4d9ed;
+      margin: 20px 0;
+    }
+
+    .button {
+      width: 100%;
+      padding: 16px;
+      border: none;
+      border-radius: 11px;
+      background: linear-gradient(100deg, #0877e8, #20a5ff);
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px rgba(22,139,255,.25);
+    }
+
+    .button:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .message {
+      display: none;
+      margin-top: 18px;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    .message.error {
+      display: block;
+      background: rgba(255,98,98,.1);
+      border: 1px solid rgba(255,98,98,.3);
+      color: #ffaaaa;
+    }
+
+    .message.success {
+      display: block;
+      background: rgba(40,209,124,.1);
+      border: 1px solid rgba(40,209,124,.3);
+      color: #a6f1c9;
+    }
+
+    .message.info {
+      display: block;
+      background: rgba(22,139,255,.1);
+      border: 1px solid rgba(22,139,255,.3);
+      color: #c4e4ff;
+    }
+
+    .small-print {
+      color: #8499ae;
+      font-size: 11px;
+      text-align: center;
+      margin-top: 16px;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding: 25px 0;
+      text-align: center;
+      color: #8499ae;
+      font-size: 12px;
+    }
+
+    footer a {
+      margin: 0 8px;
+      text-decoration: none;
+    }
+
+    @media (max-width: 760px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .product-image {
+        max-width: 210px;
+      }
+
+      .card {
+        padding: 22px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .grid-fields {
         grid-template-columns: 1fr;
         gap: 0;
+      }
+
+      .hero {
+        padding-top: 40px;
+      }
     }
-}
-</style>
+  </style>
 </head>
 
 <body>
 
-<div class="announcement">
-CHRISTMAS & NEW YEAR JBL GIVEAWAY
-</div>
+  <header>
+    <div class="container">
+      <div class="logo">GIVEAWAY<span>2026</span></div>
+    </div>
+  </header>
 
-<header>
-<nav>
-    <a href="index.html" class="logo">
-        JBL<span> GIVEAWAY</span>
-    </a>
+  <section class="hero">
+    <div class="eyebrow">DELIVERY INFORMATION</div>
+    <h1>Where should we <span>send your prize?</span></h1>
+    <p>
+      Enter your delivery details below. Your claim must be verified
+      by our secure system before delivery information can be submitted.
+    </p>
+  </section>
 
-    <a href="index.html" class="back-link">
-        HOME
-    </a>
-</nav>
-</header>
+  <main class="container content">
 
-<main>
+    <section class="card product-card">
+      <img
+        src="assets/iphone image.png"
+        alt="iPhone 17 prize"
+        class="product-image"
+      >
 
-<div class="layout">
+      <h2>iPhone 17 Giveaway</h2>
 
-    <!-- DELIVERY FORM -->
+      <p>
+        Please make sure your delivery information is accurate
+        so that an eligible recipient can be contacted.
+      </p>
 
-    <section class="card">
-
-        <div class="eyebrow">
-            PRIZE FULFILMENT
-        </div>
-
-        <h1>
-            YOUR PRIZE.<br>
-            <span>YOUR DELIVERY.</span>
-        </h1>
-
-        <p class="description">
-            Provide your delivery information to arrange
-            fulfilment of your verified JBL prize.
-        </p>
-
-        <div class="verified" id="verificationStatus">
-            Checking your verified winner claim...
-        </div>
-
-        <form id="deliveryForm">
-
-            <div class="form-group">
-                <label for="fullname">RECIPIENT FULL NAME</label>
-
-                <input
-                    type="text"
-                    id="fullname"
-                    name="fullname"
-                    placeholder="Full name"
-                    autocomplete="name"
-                    maxlength="100"
-                    required>
-            </div>
-
-            <div class="form-group">
-                <label for="phone">CONTACT MOBILE NUMBER</label>
-
-                <input
-                    type="tel"
-                    id="phone"
-                    name="phone"
-                    placeholder="+27 00 000 0000"
-                    autocomplete="tel"
-                    maxlength="20"
-                    required>
-            </div>
-
-            <div class="form-group">
-                <label for="address">STREET ADDRESS</label>
-
-                <input
-                    type="text"
-                    id="address"
-                    name="address"
-                    placeholder="House number and street name"
-                    autocomplete="street-address"
-                    maxlength="200"
-                    required>
-            </div>
-
-            <div class="form-group">
-                <label for="address2">
-                    APARTMENT / UNIT (OPTIONAL)
-                </label>
-
-                <input
-                    type="text"
-                    id="address2"
-                    name="address2"
-                    placeholder="Apartment, complex or unit"
-                    maxlength="150">
-            </div>
-
-            <div class="two-columns">
-
-                <div class="form-group">
-                    <label for="city">CITY / TOWN</label>
-
-                    <input
-                        type="text"
-                        id="city"
-                        name="city"
-                        placeholder="Your city"
-                        autocomplete="address-level2"
-                        maxlength="100"
-                        required>
-                </div>
-
-                <div class="form-group">
-                    <label for="postal">POSTAL CODE</label>
-
-                    <input
-                        type="text"
-                        id="postal"
-                        name="postal"
-                        placeholder="0000"
-                        autocomplete="postal-code"
-                        maxlength="10"
-                        required>
-                </div>
-
-            </div>
-
-            <div class="form-group">
-                <label for="province">PROVINCE</label>
-
-                <select
-                    id="province"
-                    name="province"
-                    autocomplete="address-level1"
-                    required>
-
-                    <option value="">Select province</option>
-                    <option>Eastern Cape</option>
-                    <option>Free State</option>
-                    <option>Gauteng</option>
-                    <option>KwaZulu-Natal</option>
-                    <option>Limpopo</option>
-                    <option>Mpumalanga</option>
-                    <option>North West</option>
-                    <option>Northern Cape</option>
-                    <option>Western Cape</option>
-
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="instructions">
-                    DELIVERY INSTRUCTIONS (OPTIONAL)
-                </label>
-
-                <textarea
-                    id="instructions"
-                    name="instructions"
-                    placeholder="Any useful delivery information..."
-                    maxlength="500"></textarea>
-            </div>
-
-            <button
-                type="submit"
-                class="submit-button"
-                id="submitButton"
-                disabled>
-
-                CONTINUE TO SECURE PAYMENT →
-
-            </button>
-
-            <div
-                id="formMessage"
-                class="message"
-                role="status"
-                aria-live="polite">
-            </div>
-
-        </form>
-
-        <p class="payment-note">
-            Your delivery information will be processed
-            according to the competition privacy policy.
-        </p>
-
+      <div class="status" id="claimStatus">
+        Checking your claim...
+      </div>
     </section>
 
-    <!-- ORDER SUMMARY -->
+    <section class="card form-card">
+      <h2>Delivery details</h2>
 
-    <aside class="card summary">
+      <p class="form-description">
+        Complete all required fields using the recipient's correct details.
+      </p>
 
-        <div class="eyebrow">
-            YOUR PRIZE SUMMARY
+      <form id="deliveryForm">
+
+        <div class="field">
+          <label for="fullName">Full name *</label>
+          <input
+            type="text"
+            id="fullName"
+            name="full_name"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            required
+            maxlength="120"
+          >
         </div>
 
-        <img
-            src="assets/jbl-speaker.jpeg"
-            alt="JBL portable Bluetooth speaker"
-            class="product-image"
-            onerror="this.src='https://placehold.co/400x300/191919/ff6500?text=JBL+Speaker'">
+        <div class="field">
+          <label for="phone">Mobile number *</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="e.g. 082 123 4567"
+            autocomplete="tel"
+            required
+            maxlength="30"
+          >
+        </div>
 
-        <h2>JBL Portable Speaker</h2>
+        <div class="field">
+          <label for="email">Email address *</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            autocomplete="email"
+            required
+            maxlength="254"
+          >
+        </div>
 
-        <p class="summary-description">
-            Christmas & New Year giveaway prize
+        <div class="field">
+          <label for="address">Street address *</label>
+          <input
+            type="text"
+            id="address"
+            name="address"
+            placeholder="House number and street name"
+            autocomplete="street-address"
+            required
+            maxlength="200"
+          >
+        </div>
+
+        <div class="field">
+          <label for="unit">Apartment, building or unit</label>
+          <input
+            type="text"
+            id="unit"
+            name="unit"
+            placeholder="Apartment or unit (optional)"
+            maxlength="120"
+          >
+        </div>
+
+        <div class="grid-fields">
+
+          <div class="field">
+            <label for="city">City / Town *</label>
+            <input
+              type="text"
+              id="city"
+              name="city"
+              placeholder="City or town"
+              autocomplete="address-level2"
+              required
+              maxlength="100"
+            >
+          </div>
+
+          <div class="field">
+            <label for="postalCode">Postal code *</label>
+            <input
+              type="text"
+              id="postalCode"
+              name="postal_code"
+              placeholder="Postal code"
+              autocomplete="postal-code"
+              required
+              maxlength="20"
+            >
+          </div>
+
+        </div>
+
+        <div class="field">
+          <label for="province">Province *</label>
+
+          <select
+            id="province"
+            name="province"
+            autocomplete="address-level1"
+            required
+          >
+            <option value="">Select your province</option>
+            <option value="Eastern Cape">Eastern Cape</option>
+            <option value="Free State">Free State</option>
+            <option value="Gauteng">Gauteng</option>
+            <option value="KwaZulu-Natal">KwaZulu-Natal</option>
+            <option value="Limpopo">Limpopo</option>
+            <option value="Mpumalanga">Mpumalanga</option>
+            <option value="Northern Cape">Northern Cape</option>
+            <option value="North West">North West</option>
+            <option value="Western Cape">Western Cape</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="instructions">Delivery instructions</label>
+          <textarea
+            id="instructions"
+            name="delivery_instructions"
+            placeholder="Gate code, directions or other useful information (optional)"
+            maxlength="500"
+          ></textarea>
+        </div>
+
+        <div class="notice">
+          <strong>Before submitting:</strong>
+          Check that your address and contact details are correct.
+          Submitting this form does not independently confirm a prize
+          or guarantee delivery.
+        </div>
+
+        <button
+          type="submit"
+          class="button"
+          id="submitButton"
+          disabled
+        >
+          Verify claim to continue
+        </button>
+
+        <div id="formMessage" class="message" role="status" aria-live="polite"></div>
+
+        <p class="small-print">
+          Your details should only be processed for legitimate claim
+          administration and delivery, in accordance with the privacy policy.
         </p>
 
-        <div class="summary-line">
-            <span>Prize</span>
-            <span>R0.00</span>
-        </div>
+      </form>
+    </section>
 
-        <div class="summary-line">
-            <span>Delivery</span>
-            <span>R99.00</span>
-        </div>
+  </main>
 
-        <div class="summary-line total">
-            <span>Total</span>
-            <span>R99.00</span>
-        </div>
+  <footer>
+    <div class="container">
+      <p>
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="about.html">About</a>
+      </p>
 
-        <p class="payment-note">
-            R99 is the proposed nationwide delivery fee,
-            subject to the official promotion terms.
+      <p style="margin-top:12px;">
+        This page is not affiliated with or endorsed by Takealot
+        unless expressly authorized in writing.
+      </p>
 
-            <br><br>
+      <p style="margin-top:8px;">
+        © 2026 Giveaway. All rights reserved.
+      </p>
+    </div>
+  </footer>
 
-            Payment is available only to verified winners
-            and must be processed through the authorized
-            payment provider.
+  <script>
+    // ==========================================
+    // SUPABASE CONFIGURATION
+    // ==========================================
 
-            <br><br>
+    const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+    const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
 
-            Never enter card details directly on this page.
-        </p>
+    const VERIFY_ENDPOINT =
+      "/functions/v1/verify-giveaway-claim";
 
-    </aside>
+    const DELIVERY_ENDPOINT =
+      "/functions/v1/submit-delivery-details";
 
-</div>
+    // ==========================================
+    // PAGE ELEMENTS
+    // ==========================================
 
-</main>
+    const claimStatus = document.getElementById("claimStatus");
+    const deliveryForm = document.getElementById("deliveryForm");
+    const submitButton = document.getElementById("submitButton");
+    const formMessage = document.getElementById("formMessage");
 
-<footer>
+    let verifiedClaim = false;
+    let claimId = null;
 
-    © 2026 Christmas & New Year JBL Giveaway.
+    // ==========================================
+    // MESSAGE HELPER
+    // ==========================================
 
-    <br>
-
-    Independent promotion. Takealot and JBL branding
-    require appropriate authorization.
-
-</footer>
-
-<script>
-
-/*
-=====================================================
-SUPABASE CONFIGURATION
-=====================================================
-
-Replace the placeholders with your Supabase project
-URL and publishable key.
-
-Required Edge Functions:
-
-1. verify-giveaway-claim
-2. submit-delivery-details
-3. create-delivery-checkout
-
-The backend must independently verify winner status,
-validate the delivery claim and create the payment
-session with the authorized payment provider.
-
-Never use a service_role key in frontend JavaScript.
-*/
-
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
-
-const VERIFY_ENDPOINT =
-    "/functions/v1/verify-giveaway-claim";
-
-const DELIVERY_ENDPOINT =
-    "/functions/v1/submit-delivery-details";
-
-const CHECKOUT_ENDPOINT =
-    "/functions/v1/create-delivery-checkout";
-
-const claimId =
-    sessionStorage.getItem("giveaway_claim_id");
-
-const statusBox =
-    document.getElementById("verificationStatus");
-
-const form =
-    document.getElementById("deliveryForm");
-
-const submitButton =
-    document.getElementById("submitButton");
-
-const message =
-    document.getElementById("formMessage");
-
-let verifiedClaim = false;
-
-function showMessage(text, type) {
-
-    message.textContent = text;
-    message.className = "message " + type;
-
-}
-
-async function apiRequest(endpoint, data) {
-
-    const response = await fetch(
-        SUPABASE_URL.replace(/\/$/, "") + endpoint,
-        {
-            method: "POST",
-
-            headers: {
-                "Content-Type": "application/json",
-                "apikey": SUPABASE_ANON_KEY,
-                "Authorization": "Bearer " + SUPABASE_ANON_KEY
-            },
-
-            body: JSON.stringify(data)
-        }
-    );
-
-    const result = await response.json();
-
-    if (!response.ok) {
-        throw new Error(
-            result.message || "Request could not be completed."
-        );
+    function showMessage(message, type) {
+      formMessage.className = "message " + type;
+      formMessage.textContent = message;
     }
 
-    return result;
-}
+    // ==========================================
+    // VERIFY CLAIM WITH SUPABASE
+    // ==========================================
 
-async function verifyClaim() {
+    async function verifyClaim() {
+      claimId = sessionStorage.getItem("giveaway_claim_id");
 
-    if (
-        !claimId ||
-        SUPABASE_URL.includes("YOUR_SUPABASE") ||
-        SUPABASE_ANON_KEY.includes("YOUR_SUPABASE")
-    ) {
+      if (!claimId) {
+        claimStatus.textContent =
+          "No claim reference was found. Please return to the claim verification page.";
 
-        statusBox.textContent =
-            "Your secure winner verification service is not configured. Delivery is unavailable.";
+        submitButton.disabled = true;
+        submitButton.textContent = "Claim verification required";
+        return;
+      }
+
+      if (
+        SUPABASE_URL === "YOUR_SUPABASE_PROJECT_URL" ||
+        SUPABASE_ANON_KEY === "YOUR_SUPABASE_PUBLISHABLE_KEY"
+      ) {
+        claimStatus.textContent =
+          "The secure claim verification service has not been configured.";
+
+        showMessage(
+          "The website administrator must configure the Supabase connection before delivery details can be submitted.",
+          "error"
+        );
 
         return;
-    }
+      }
 
-    try {
-
-        const result = await apiRequest(
-            VERIFY_ENDPOINT,
-            {
-                claim_id: claimId
-            }
+      try {
+        const response = await fetch(
+          SUPABASE_URL + VERIFY_ENDPOINT,
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "apikey": SUPABASE_ANON_KEY,
+              "Authorization": "Bearer " + SUPABASE_ANON_KEY
+            },
+            body: JSON.stringify({
+              claim_id: claimId
+            })
+          }
         );
 
+        const result = await response.json();
+
         if (
-            result.status !== "winner" ||
-            result.delivery_available !== true
+          !response.ok ||
+          result.status !== "qualified"
         ) {
-            throw new Error(
-                "Your winner claim could not be verified for delivery."
-            );
+          claimStatus.textContent =
+            "Your claim could not be verified.";
+
+          showMessage(
+            result.message ||
+            "This claim is invalid, expired or not eligible for delivery.",
+            "error"
+          );
+
+          submitButton.disabled = true;
+          return;
         }
 
         verifiedClaim = true;
 
-        statusBox.textContent =
-            "✓ Your winning claim has been verified. You can now submit your delivery details.";
+        claimStatus.textContent =
+          "Your claim has been verified. You may enter your delivery details.";
 
         submitButton.disabled = false;
+        submitButton.textContent = "Submit delivery details";
 
-    } catch (error) {
+        showMessage(
+          "Claim verification successful. Please complete the delivery form.",
+          "success"
+        );
 
-        statusBox.textContent = error.message;
+      } catch (error) {
+        claimStatus.textContent =
+          "Unable to connect to the verification service.";
 
-        submitButton.disabled = true;
-
+        showMessage(
+          "Please try again later. Your claim has not been verified.",
+          "error"
+        );
+      }
     }
 
-}
+    // ==========================================
+    // SUBMIT DELIVERY DETAILS
+    // ==========================================
 
-form.addEventListener("submit", async function(event) {
+    deliveryForm.addEventListener("submit", async function(event) {
+      event.preventDefault();
 
-    event.preventDefault();
-
-    if (!verifiedClaim || !claimId) {
+      if (!verifiedClaim || !claimId) {
         showMessage(
-            "A verified winner claim is required before continuing.",
-            "error"
+          "Your claim must be verified before submitting delivery details.",
+          "error"
         );
         return;
-    }
+      }
 
-    if (!form.reportValidity()) {
+      if (!deliveryForm.reportValidity()) {
         return;
-    }
+      }
 
-    submitButton.disabled = true;
-    submitButton.textContent = "PROCESSING...";
+      submitButton.disabled = true;
+      submitButton.textContent = "Submitting...";
 
-    message.className = "message";
+      showMessage(
+        "Securely submitting your delivery information...",
+        "info"
+      );
 
-    const deliveryDetails = {
-
+      const deliveryDetails = {
         claim_id: claimId,
+        full_name: document.getElementById("fullName").value.trim(),
+        phone: document.getElementById("phone").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        address: document.getElementById("address").value.trim(),
+        unit: document.getElementById("unit").value.trim(),
+        city: document.getElementById("city").value.trim(),
+        postal_code: document.getElementById("postalCode").value.trim(),
+        province: document.getElementById("province").value,
+        delivery_instructions:
+          document.getElementById("instructions").value.trim()
+      };
 
-        recipient_name:
-            document.getElementById("fullname").value.trim(),
-
-        phone:
-            document.getElementById("phone").value.trim(),
-
-        address:
-            document.getElementById("address").value.trim(),
-
-        address2:
-            document.getElementById("address2").value.trim(),
-
-        city:
-            document.getElementById("city").value.trim(),
-
-        postal_code:
-            document.getElementById("postal").value.trim(),
-
-        province:
-            document.getElementById("province").value,
-
-        instructions:
-            document.getElementById("instructions").value.trim()
-
-    };
-
-    try {
-
-        /*
-        Save the address using the secure backend.
-        The backend must validate the claim again.
-        */
-
-        const saved = await apiRequest(
-            DELIVERY_ENDPOINT,
-            deliveryDetails
+      try {
+        const response = await fetch(
+          SUPABASE_URL + DELIVERY_ENDPOINT,
+          {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "apikey": SUPABASE_ANON_KEY,
+              "Authorization": "Bearer " + SUPABASE_ANON_KEY
+            },
+            body: JSON.stringify(deliveryDetails)
+          }
         );
 
-        if (!saved.delivery_id) {
-            throw new Error(
-                "Delivery details could not be confirmed."
-            );
+        const result = await response.json();
+
+        if (!response.ok || result.status !== "received") {
+          throw new Error(
+            result.message ||
+            "Your delivery information could not be submitted."
+          );
         }
-
-        /*
-        Ask the backend to create a hosted payment
-        session. The server must determine the amount
-        and currency, not trust the browser.
-        */
-
-        const checkout = await apiRequest(
-            CHECKOUT_ENDPOINT,
-            {
-                delivery_id: saved.delivery_id,
-                claim_id: claimId
-            }
-        );
-
-        if (
-            typeof checkout.checkout_url !== "string" ||
-            !checkout.checkout_url.startsWith("https://")
-        ) {
-            throw new Error(
-                "Secure payment checkout is not available."
-            );
-        }
-
-        const paymentURL = new URL(checkout.checkout_url);
-
-        const approvedHosts = [
-            // Add your payment provider's verified
-            // checkout hostname here after configuration.
-        ];
-
-        if (!approvedHosts.includes(paymentURL.hostname)) {
-            throw new Error(
-                "Payment provider domain is not configured."
-            );
-        }
-
-        window.location.assign(paymentURL.href);
-
-    } catch (error) {
 
         showMessage(
-            error.message ||
-            "Unable to process delivery details. Please try again.",
-            "error"
+          result.message ||
+          "Your delivery information has been received. You will be contacted using the details provided.",
+          "success"
+        );
+
+        submitButton.textContent = "Details submitted";
+
+        // Only redirect to a same-origin confirmation page.
+        if (result.confirmation_url) {
+          const destination = new URL(
+            result.confirmation_url,
+            window.location.origin
+          );
+
+          if (destination.origin === window.location.origin) {
+            window.location.assign(destination.href);
+          }
+        }
+
+      } catch (error) {
+        showMessage(
+          error.message || "Something went wrong. Please try again.",
+          "error"
         );
 
         submitButton.disabled = false;
-        submitButton.textContent =
-            "CONTINUE TO SECURE PAYMENT →";
+        submitButton.textContent = "Try again";
+      }
+    });
 
-    }
+    // ==========================================
+    // START CLAIM VERIFICATION
+    // ==========================================
 
-});
-
-verifyClaim();
-
-</script>
+    verifyClaim();
+  </script>
 
 </body>
 </html>
